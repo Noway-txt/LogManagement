@@ -55,9 +55,7 @@ def parsing_ligne(ligne : str):
         ip = None
 
     dict_parsing["ipaddress"] = ip
-    #On fait un tuple car les données sont immuables
-    metadonnees 
-    
+
     dict_parsing["user"] = liste_data[3]
 
     try: 
