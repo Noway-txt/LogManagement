@@ -54,7 +54,7 @@ def log_valide(log):
     if not isinstance(utilisateur, str):
         return False
 
-    if re.fullmatch(r"user_\d{3}", utilisateur.strip()) is None:
+    if re.fullmatch(r"user_\d{4}", utilisateur.strip()) is None:
         return False
 
     # Vérifier que l'adresse IP est une IPv4 valide
