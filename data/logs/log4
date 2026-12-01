@@ -1,0 +1,1000 @@
+2026-11-01T10:38:15.012Z | ERROR    | 172.16.213.108 | user_9883 | Database connection timeout after 30s while executing query on table 'payments'
+2026-11-01T11:59:32.092Z | INFO     | 172.16.189.141 | user_9523 | {"action": "login", "method": "token", "success": false, "duration_ms": 63}
+2026-11-01T11:59:42.708Z | INFO     | 172.16.189.141 | user_9523 | {"action": "login", "method": "token", "success": true, "duration_ms": 330}
+2026-11-01T13:09:44.801Z | INFO     | 192.168.151.33 | user_5959 | {"action": "login", "method": "sso", "success": true, "duration_ms": 232}
+2026-11-01T14:22:22.794Z | INFO     | 10.81.151.246 | user_1859 | {"action": "login", "method": "sso", "success": true, "duration_ms": 486}
+2026-11-01T15:38:35.230Z | INFO     | 172.16.40.88  | user_2144 | {"action": "login", "method": "otp", "success": true, "duration_ms": 337}
+2026-11-01T17:01:17.534Z | INFO     | 10.116.109.12 | user_5489 | {"action": "login", "method": "sso", "success": true, "duration_ms": 112}
+2026-11-01T17:13:31.098Z | ERROR    | 172.16.85.165 | user_5402 | Database connection timeout after 30s while executing query on table 'sessions'
+2026-11-01T18:37:01.183Z | ERROR    | 172.16.92.3   | user_5675 | Database connection timeout after 30s while executing query on table 'invoices'
+2026-11-01T19:23:14.457Z | ERROR    | 172.16.15.142 | user_0232 | Database connection timeout after 30s while executing query on table 'invoices'
+2026-11-01T19:59:15.539Z | INFO     | 10.225.17.87  | user_7084 | {"action": "login", "method": "otp", "success": true, "duration_ms": 490}
+2026-11-01T20:55:10.215Z | INFO     | 10.81.151.246 | user_1859 | {"action": "login", "method": "token", "success": true, "duration_ms": 222}
+2026-11-01T22:08:51.276Z | ERROR    | 192.168.150.225 | user_1966 | Database connection timeout after 30s while executing query on table 'orders'
+2026-11-01T22:46:39.512Z | INFO     | 172.16.40.88  | user_2144 | {"action": "login", "method": "password", "success": true, "duration_ms": 309}
+2026-11-01T23:48:02.747Z | WARNING  | 192.168.151.33 | user_5959 | {"action": "upload", "file": "rapport_q3.pdf", "size_mb": 45.9, "warning": "file size close to limit (50 MB)"}
+2026-11-02T00:15:43.984Z | INFO     | 192.168.20.49 | user_7545 | {"action": "login", "method": "sso", "success": true, "duration_ms": 376}
+2026-11-02T01:27:54.933Z | INFO     | 192.168.255.143 | user_0982 | {"action": "login", "method": "sso", "success": true, "duration_ms": 657}
+2026-11-02T01:58:40.554Z | INFO     | 172.16.189.141 | user_9523 | {"action": "login", "method": "sso", "success": true, "duration_ms": 469}
+2026-11-02T02:54:24.474Z | INFO     | 172.16.111.251 | user_8491 | {"action": "login", "method": "otp", "success": true, "duration_ms": 384}
+2026-11-02T03:34:03.376Z | ERROR    | 172.16.101.60 | user_9291 | Database connection timeout after 30s while executing query on table 'users'
+2026-11-02T04:09:36.728Z | ERROR    | 192.168.108.217 | user_7211 | Database connection timeout after 30s while executing query on table 'users'
+2026-11-02T04:27:19.009Z | INFO     | 10.142.96.248 | user_0646 | {"action": "login", "method": "password", "success": true, "duration_ms": 805}
+2026-11-02T05:06:59.363Z | INFO     | 172.16.108.24 | user_2447 | {"action": "login", "method": "password", "success": true, "duration_ms": 768}
+2026-11-02T05:29:48.690Z | INFO     | 10.228.208.100 | user_3651 | {"action": "login", "method": "token", "success": true, "duration_ms": 869}
+2026-11-02T05:45:46.443Z | INFO     | 192.168.150.225 | user_1966 | {"action": "login", "method": "sso", "success": false, "duration_ms": 603}
+2026-11-02T05:45:51.503Z | INFO     | 192.168.150.225 | user_1966 | {"action": "login", "method": "sso", "success": true, "duration_ms": 522}
+2026-11-02T07:00:02.163Z | INFO     | 172.16.236.196 | user_1207 | {"action": "login", "method": "otp", "success": true, "duration_ms": 55}
+2026-11-02T07:04:37.295Z | WARNING  | 192.168.20.49 | user_7545 | {"action": "upload", "file": "archive_logs.zip", "size_mb": 49.0, "warning": "file size close to limit (50 MB)"}
+2026-11-02T08:24:43.211Z | INFO     | 10.96.192.231 | user_1334 | {"action": "login", "method": "token", "success": true, "duration_ms": 504}
+2026-11-02T08:28:01.742Z | INFO     | 172.16.213.108 | user_9883 | {"action": "login", "method": "password", "success": true, "duration_ms": 724}
+2026-11-02T09:50:28.807Z | INFO     | 192.168.150.225 | user_1966 | {"action": "login", "method": "password", "success": false, "duration_ms": 222}
+2026-11-02T09:50:30.376Z | INFO     | 192.168.150.225 | user_1966 | {"action": "login", "method": "password", "success": false, "duration_ms": 317}
+2026-11-02T09:50:33.610Z | INFO     | 192.168.150.225 | user_1966 | {"action": "login", "method": "password", "success": false, "duration_ms": 773}
+2026-11-02T09:50:41.234Z | INFO     | 192.168.150.225 | user_1966 | {"action": "login", "method": "password", "success": false, "duration_ms": 890}
+2026-11-02T09:50:45.305Z | INFO     | 192.168.150.225 | user_1966 | {"action": "login", "method": "password", "success": true, "duration_ms": 39}
+2026-11-02T10:30:33.512Z | ERROR    | 10.225.17.87  | user_7084 | Database connection timeout after 30s while executing query on table 'products'
+2026-11-02T11:16:26.424Z | WARNING  | 172.16.101.60 | user_9291 | {"action": "upload", "file": "presentation.pptx", "size_mb": 45.7, "warning": "file size close to limit (50 MB)"}
+2026-11-02T11:46:46.021Z | INFO     | 192.168.255.143 | user_0982 | {"action": "login", "method": "sso", "success": true, "duration_ms": 233}
+2026-11-02T12:26:24.384Z | INFO     | 172.16.236.196 | user_1207 | {"action": "login", "method": "password", "success": true, "duration_ms": 227}
+2026-11-02T13:39:44.402Z | INFO     | 10.228.208.100 | user_3651 | {"action": "login", "method": "sso", "success": true, "duration_ms": 33}
+2026-11-02T14:45:05.630Z | INFO     | 10.7.172.249  | user_1243 | {"action": "login", "method": "token", "success": true, "duration_ms": 492}
+2026-11-02T15:32:31.980Z | INFO     | 10.7.45.177   | user_0045 | {"action": "login", "method": "otp", "success": false, "duration_ms": 604}
+2026-11-02T15:32:39.177Z | INFO     | 10.7.45.177   | user_0045 | {"action": "login", "method": "otp", "success": true, "duration_ms": 585}
+2026-11-02T16:17:53.907Z | INFO     | 172.16.92.3   | user_5675 | {"action": "login", "method": "sso", "success": true, "duration_ms": 791}
+2026-11-02T16:32:50.918Z | WARNING  | 172.16.236.196 | user_1207 | {"action": "upload", "file": "presentation.pptx", "size_mb": 47.5, "warning": "file size close to limit (50 MB)"}
+2026-11-02T17:40:14.262Z | INFO     | 192.168.194.79 | user_8407 | {"action": "login", "method": "password", "success": false, "duration_ms": 48}
+2026-11-02T17:40:17.332Z | INFO     | 192.168.194.79 | user_8407 | {"action": "login", "method": "password", "success": false, "duration_ms": 712}
+2026-11-02T17:40:25.288Z | INFO     | 192.168.194.79 | user_8407 | {"action": "login", "method": "password", "success": false, "duration_ms": 666}
+2026-11-02T17:40:30.244Z | INFO     | 192.168.194.79 | user_8407 | {"action": "login", "method": "password", "success": false, "duration_ms": 39}
+2026-11-02T17:40:35.658Z | INFO     | 192.168.194.79 | user_8407 | {"action": "login", "method": "password", "success": true, "duration_ms": 402}
+2026-11-02T18:28:06.003Z | ERROR    | 192.168.249.54 | user_3675 | Database connection timeout after 30s while executing query on table 'invoices'
+2026-11-02T19:38:55.318Z | ERROR    | 10.7.172.249  | user_1243 | Database connection timeout after 30s while executing query on table 'products'
+2026-11-02T20:06:47.515Z | WARNING  | 10.220.153.124 | user_3333 | {"action": "upload", "file": "bilan_2026.xlsx", "size_mb": 47.3, "warning": "file size close to limit (50 MB)"}
+2026-11-02T20:38:03.178Z | INFO     | 172.16.236.196 | user_1207 | {"action": "login", "method": "token", "success": true, "duration_ms": 145}
+2026-11-02T20:58:35.871Z | INFO     | 172.16.15.142 | user_0232 | {"action": "login", "method": "token", "success": false, "duration_ms": 129}
+2026-11-02T20:58:41.975Z | INFO     | 172.16.15.142 | user_0232 | {"action": "login", "method": "token", "success": true, "duration_ms": 109}
+2026-11-02T21:53:57.925Z | INFO     | 192.168.100.9 | user_2832 | {"action": "login", "method": "otp", "success": false, "duration_ms": 164}
+2026-11-02T21:54:08.420Z | INFO     | 192.168.100.9 | user_2832 | {"action": "login", "method": "otp", "success": true, "duration_ms": 236}
+2026-11-02T23:08:19.229Z | WARNING  | 192.168.150.225 | user_1966 | {"action": "upload", "file": "presentation.pptx", "size_mb": 47.2, "warning": "file size close to limit (50 MB)"}
+2026-11-02T23:44:34.074Z | INFO     | 192.168.182.106 | user_2475 | {"action": "login", "method": "password", "success": true, "duration_ms": 143}
+2026-11-03T01:09:50.831Z | INFO     | 172.16.111.251 | user_8491 | {"action": "login", "method": "password", "success": true, "duration_ms": 897}
+2026-11-03T01:55:55.173Z | INFO     | 172.16.213.108 | user_9883 | {"action": "login", "method": "otp", "success": false, "duration_ms": 40}
+2026-11-03T01:56:01.278Z | INFO     | 172.16.213.108 | user_9883 | {"action": "login", "method": "otp", "success": true, "duration_ms": 462}
+2026-11-03T02:09:31.839Z | INFO     | 192.168.15.51 | user_8831 | {"action": "login", "method": "token", "success": true, "duration_ms": 185}
+2026-11-03T03:17:48.544Z | ERROR    | 203.0.113.151 | user_6675 | Database connection timeout after 30s while executing query on table 'sessions'
+2026-11-03T03:27:26.195Z | ERROR    | 192.168.151.33 | user_5959 | Database connection timeout after 30s while executing query on table 'orders'
+2026-11-03T03:45:37.324Z | ERROR    | 172.16.213.108 | user_9883 | Database connection timeout after 30s while executing query on table 'users'
+2026-11-03T04:40:19.764Z | INFO     | 10.220.153.124 | user_3333 | {"action": "login", "method": "otp", "success": false, "duration_ms": 699}
+2026-11-03T04:40:24.381Z | INFO     | 10.220.153.124 | user_3333 | {"action": "login", "method": "otp", "success": true, "duration_ms": 853}
+2026-11-03T05:38:07.907Z | INFO     | 192.168.150.225 | user_1966 | {"action": "login", "method": "password", "success": true, "duration_ms": 710}
+2026-11-03T05:40:20.392Z | ERROR    | 172.16.236.196 | user_1207 | Database connection timeout after 30s while executing query on table 'sessions'
+2026-11-03T06:43:07.922Z | INFO     | 10.82.75.216  | user_1769 | {"action": "login", "method": "password", "success": true, "duration_ms": 738}
+2026-11-03T07:04:18.417Z | WARNING  | 172.16.85.165 | user_5402 | {"action": "upload", "file": "presentation.pptx", "size_mb": 45.9, "warning": "file size close to limit (50 MB)"}
+2026-11-03T08:24:03.315Z | INFO     | 192.168.151.33 | user_5959 | {"action": "login", "method": "sso", "success": true, "duration_ms": 319}
+2026-11-03T08:42:57.165Z | INFO     | 192.168.108.217 | user_7211 | {"action": "login", "method": "token", "success": true, "duration_ms": 475}
+2026-11-03T10:05:33.725Z | INFO     | 172.16.85.165 | user_5402 | {"action": "login", "method": "password", "success": true, "duration_ms": 729}
+2026-11-03T11:13:35.184Z | INFO     | 10.45.154.184 | user_4100 | {"action": "login", "method": "password", "success": false, "duration_ms": 793}
+2026-11-03T11:13:40.641Z | INFO     | 10.45.154.184 | user_4100 | {"action": "login", "method": "password", "success": false, "duration_ms": 893}
+2026-11-03T11:13:43.919Z | INFO     | 10.45.154.184 | user_4100 | {"action": "login", "method": "password", "success": false, "duration_ms": 133}
+2026-11-03T11:13:51.356Z | INFO     | 10.45.154.184 | user_4100 | {"action": "login", "method": "password", "success": true, "duration_ms": 30}
+2026-11-03T11:55:59.936Z | ERROR    | 10.82.75.216  | user_1769 | Database connection timeout after 30s while executing query on table 'sessions'
+2026-11-03T13:19:55.232Z | INFO     | 192.168.84.190 | user_8453 | {"action": "login", "method": "token", "success": true, "duration_ms": 285}
+2026-11-03T13:31:01.216Z | INFO     | 172.16.101.60 | user_9291 | {"action": "login", "method": "password", "success": true, "duration_ms": 111}
+2026-11-03T14:15:48.047Z | INFO     | 10.82.75.216  | user_1769 | {"action": "login", "method": "sso", "success": true, "duration_ms": 101}
+2026-11-03T14:36:55.268Z | INFO     | 172.16.92.3   | user_5675 | {"action": "login", "method": "password", "success": true, "duration_ms": 634}
+2026-11-03T15:56:15.072Z | INFO     | 203.0.113.151 | user_3651 | {"action": "login", "method": "password", "success": false, "duration_ms": 321}
+2026-11-03T15:56:15.963Z | INFO     | 203.0.113.151 | user_3651 | {"action": "login", "method": "password", "success": false, "duration_ms": 818}
+2026-11-03T15:56:17.969Z | INFO     | 203.0.113.151 | user_3651 | {"action": "login", "method": "password", "success": false, "duration_ms": 274}
+2026-11-03T15:56:20.116Z | INFO     | 203.0.113.151 | user_3651 | {"action": "login", "method": "password", "success": false, "duration_ms": 691}
+2026-11-03T15:56:20.376Z | INFO     | 203.0.113.151 | user_3651 | {"action": "login", "method": "password", "success": false, "duration_ms": 895}
+2026-11-03T15:56:21.450Z | INFO     | 203.0.113.151 | user_3651 | {"action": "login", "method": "password", "success": false, "duration_ms": 289}
+2026-11-03T15:56:22.979Z | INFO     | 203.0.113.151 | user_3651 | {"action": "login", "method": "password", "success": false, "duration_ms": 803}
+2026-11-03T15:56:23.611Z | INFO     | 203.0.113.151 | user_3651 | {"action": "login", "method": "password", "success": false, "duration_ms": 198}
+2026-11-03T15:56:24.071Z | INFO     | 203.0.113.151 | user_3651 | {"action": "login", "method": "password", "success": false, "duration_ms": 375}
+2026-11-03T15:56:25.503Z | CRITICAL | 203.0.113.151 | user_3651 | {"event": "intrusion_detected", "attempts": 9, "target": "/admin/config", "action_taken": "ip_blocked", "service": "api-gateway"}
+2026-11-03T17:09:01.491Z | ERROR    | 10.225.17.87  | user_7084 | Database connection timeout after 30s while executing query on table 'sessions'
+2026-11-03T17:40:52.364Z | ERROR    | 10.220.153.124 | user_3333 | Database connection timeout after 30s while executing query on table 'orders'
+2026-11-03T18:27:04.518Z | INFO     | 172.16.40.88  | user_2144 | {"action": "login", "method": "otp", "success": true, "duration_ms": 138}
+2026-11-03T18:48:50.971Z | WARNING  | 10.23.91.127  | user_2197 | {"action": "upload", "file": "factures_oct.pdf", "size_mb": 47.8, "warning": "file size close to limit (50 MB)"}
+2026-11-03T19:19:52.432Z | WARNING  | 10.7.172.249  | user_1243 | {"action": "upload", "file": "bilan_2026.xlsx", "size_mb": 45.0, "warning": "file size close to limit (50 MB)"}
+2026-11-03T20:31:58.946Z | INFO     | 10.7.172.249  | user_1243 | {"action": "login", "method": "token", "success": true, "duration_ms": 116}
+2026-11-03T21:01:40.083Z | INFO     | 192.168.151.33 | user_5959 | {"action": "login", "method": "password", "success": true, "duration_ms": 461}
+2026-11-03T21:37:43.202Z | ERROR    | 192.168.87.248 | user_6675 | Database connection timeout after 30s while executing query on table 'products'
+2026-11-03T22:30:13.357Z | INFO     | 192.168.151.33 | user_5959 | {"action": "login", "method": "sso", "success": true, "duration_ms": 563}
+2026-11-03T23:57:49.163Z | INFO     | 172.16.189.141 | user_9523 | {"action": "login", "method": "password", "success": false, "duration_ms": 734}
+2026-11-03T23:57:52.746Z | INFO     | 172.16.189.141 | user_9523 | {"action": "login", "method": "password", "success": false, "duration_ms": 854}
+2026-11-03T23:58:00.735Z | INFO     | 172.16.189.141 | user_9523 | {"action": "login", "method": "password", "success": false, "duration_ms": 475}
+2026-11-03T23:58:03.566Z | INFO     | 172.16.189.141 | user_9523 | {"action": "login", "method": "password", "success": true, "duration_ms": 107}
+2026-11-04T00:24:27.964Z | CRITICAL | 203.0.113.49  | user_2780 | {"event": "intrusion_detected", "attempts": 346, "target": "/admin/config", "action_taken": "ip_blocked", "service": "auth-gateway"}
+2026-11-04T00:51:07.078Z | INFO     | 10.142.96.248 | user_0646 | {"action": "login", "method": "sso", "success": true, "duration_ms": 125}
+2026-11-04T01:36:53.362Z | INFO     | 192.168.100.9 | user_2832 | {"action": "login", "method": "otp", "success": true, "duration_ms": 621}
+2026-11-04T02:43:56.575Z | INFO     | 192.168.182.106 | user_2475 | {"action": "login", "method": "sso", "success": true, "duration_ms": 366}
+2026-11-04T04:02:46.065Z | WARNING  | 10.215.66.176 | user_0424 | {"action": "upload", "file": "factures_oct.pdf", "size_mb": 48.5, "warning": "file size close to limit (50 MB)"}
+2026-11-04T04:02:49.970Z | INFO     | 10.82.75.216  | user_1769 | {"action": "login", "method": "password", "success": false, "duration_ms": 181}
+2026-11-04T04:02:53.126Z | INFO     | 10.82.75.216  | user_1769 | {"action": "login", "method": "password", "success": true, "duration_ms": 808}
+2026-11-04T05:19:30.653Z | CRITICAL | 203.0.113.127 | user_1859 | {"event": "intrusion_detected", "attempts": 450, "target": "/internal/debug", "action_taken": "ip_blocked", "service": "payment-service"}
+2026-11-04T06:47:43.031Z | INFO     | 192.168.194.79 | user_8407 | {"action": "login", "method": "password", "success": true, "duration_ms": 167}
+2026-11-04T08:14:57.578Z | INFO     | 10.220.153.124 | user_3333 | {"action": "login", "method": "sso", "success": true, "duration_ms": 283}
+2026-11-04T08:16:31.592Z | WARNING  | 192.168.182.106 | user_2475 | {"action": "upload", "file": "backup_db.sql", "size_mb": 45.2, "warning": "file size close to limit (50 MB)"}
+2026-11-04T08:53:21.975Z | ERROR    | 172.16.85.165 | user_5402 | Database connection timeout after 30s while executing query on table 'sessions'
+2026-11-04T09:56:03.701Z | WARNING  | 10.116.109.12 | user_5489 | {"action": "upload", "file": "archive_logs.zip", "size_mb": 46.0, "warning": "file size close to limit (50 MB)"}
+2026-11-04T10:51:45.155Z | ERROR    | 10.215.66.176 | user_0424 | Database connection timeout after 30s while executing query on table 'payments'
+2026-11-04T12:19:55.023Z | INFO     | 10.220.153.124 | user_3333 | {"action": "login", "method": "password", "success": true, "duration_ms": 568}
+2026-11-04T12:27:25.656Z | ERROR    | 10.225.17.87  | user_7084 | Database connection timeout after 30s while executing query on table 'payments'
+2026-11-04T13:01:05.105Z | INFO     | 10.225.17.87  | user_7084 | {"action": "login", "method": "sso", "success": true, "duration_ms": 400}
+2026-11-04T13:34:34.171Z | INFO     | 10.81.151.246 | user_1859 | {"action": "login", "method": "password", "success": false, "duration_ms": 347}
+2026-11-04T13:34:38.466Z | INFO     | 10.81.151.246 | user_1859 | {"action": "login", "method": "password", "success": false, "duration_ms": 361}
+2026-11-04T13:34:46.020Z | INFO     | 10.81.151.246 | user_1859 | {"action": "login", "method": "password", "success": false, "duration_ms": 161}
+2026-11-04T13:34:49.471Z | INFO     | 10.81.151.246 | user_1859 | {"action": "login", "method": "password", "success": true, "duration_ms": 24}
+2026-11-04T14:57:01.922Z | ERROR    | 192.168.249.54 | user_3675 | Database connection timeout after 30s while executing query on table 'sessions'
+2026-11-04T15:28:11.488Z | INFO     | 192.168.182.106 | user_2475 | {"action": "login", "method": "sso", "success": true, "duration_ms": 193}
+2026-11-04T15:38:10.424Z | INFO     | 172.16.40.88  | user_2144 | {"action": "login", "method": "password", "success": true, "duration_ms": 766}
+2026-11-04T16:55:28.905Z | INFO     | 172.16.85.165 | user_5402 | {"action": "login", "method": "otp", "success": true, "duration_ms": 677}
+2026-11-04T17:49:53.099Z | INFO     | 192.168.150.225 | user_1966 | {"action": "login", "method": "otp", "success": true, "duration_ms": 121}
+2026-11-04T19:14:27.383Z | INFO     | 172.16.40.88  | user_2144 | {"action": "login", "method": "sso", "success": true, "duration_ms": 464}
+2026-11-04T19:35:26.888Z | INFO     | 192.168.100.9 | user_2832 | {"action": "login", "method": "password", "success": true, "duration_ms": 57}
+2026-11-04T21:02:07.670Z | ERROR    | 192.168.108.217 | user_7211 | Database connection timeout after 30s while executing query on table 'invoices'
+2026-11-04T21:39:54.803Z | INFO     | 192.168.15.51 | user_8831 | {"action": "login", "method": "otp", "success": true, "duration_ms": 525}
+2026-11-04T21:57:14.766Z | INFO     | 10.7.45.177   | user_0045 | {"action": "login", "method": "password", "success": true, "duration_ms": 830}
+2026-11-04T23:03:52.598Z | WARNING  | 172.16.85.165 | user_5402 | {"action": "upload", "file": "presentation.pptx", "size_mb": 47.0, "warning": "file size close to limit (50 MB)"}
+2026-11-05T00:24:06.434Z | INFO     | 10.116.109.12 | user_5489 | {"action": "login", "method": "password", "success": false, "duration_ms": 760}
+2026-11-05T00:24:13.281Z | INFO     | 10.116.109.12 | user_5489 | {"action": "login", "method": "password", "success": false, "duration_ms": 456}
+2026-11-05T00:24:19.454Z | INFO     | 10.116.109.12 | user_5489 | {"action": "login", "method": "password", "success": false, "duration_ms": 605}
+2026-11-05T00:24:26.629Z | INFO     | 10.116.109.12 | user_5489 | {"action": "login", "method": "password", "success": false, "duration_ms": 407}
+2026-11-05T00:24:33.358Z | INFO     | 10.116.109.12 | user_5489 | {"action": "login", "method": "password", "success": true, "duration_ms": 466}
+2026-11-05T01:26:43.105Z | INFO     | 172.16.108.24 | user_2447 | {"action": "login", "method": "sso", "success": false, "duration_ms": 70}
+2026-11-05T01:26:55.237Z | INFO     | 172.16.108.24 | user_2447 | {"action": "login", "method": "sso", "success": true, "duration_ms": 553}
+2026-11-05T02:45:17.444Z | INFO     | 10.225.17.87  | user_7084 | {"action": "login", "method": "otp", "success": true, "duration_ms": 613}
+2026-11-05T03:48:48.567Z | INFO     | 203.0.113.226 | user_2144 | {"action": "login", "method": "password", "success": false, "duration_ms": 778}
+2026-11-05T03:48:49.326Z | INFO     | 203.0.113.226 | user_2144 | {"action": "login", "method": "password", "success": false, "duration_ms": 814}
+2026-11-05T03:48:49.502Z | INFO     | 203.0.113.226 | user_2144 | {"action": "login", "method": "password", "success": false, "duration_ms": 541}
+2026-11-05T03:48:51.658Z | INFO     | 203.0.113.226 | user_2144 | {"action": "login", "method": "password", "success": false, "duration_ms": 543}
+2026-11-05T03:48:53.741Z | INFO     | 203.0.113.226 | user_2144 | {"action": "login", "method": "password", "success": false, "duration_ms": 558}
+2026-11-05T03:48:53.884Z | INFO     | 203.0.113.226 | user_2144 | {"action": "login", "method": "password", "success": false, "duration_ms": 652}
+2026-11-05T03:48:54.071Z | INFO     | 203.0.113.226 | user_2144 | {"action": "login", "method": "password", "success": false, "duration_ms": 884}
+2026-11-05T03:48:55.875Z | INFO     | 203.0.113.226 | user_2144 | {"action": "login", "method": "password", "success": false, "duration_ms": 47}
+2026-11-05T03:48:57.107Z | INFO     | 203.0.113.226 | user_2144 | {"action": "login", "method": "password", "success": false, "duration_ms": 625}
+2026-11-05T03:48:58.886Z | INFO     | 203.0.113.226 | user_2144 | {"action": "login", "method": "password", "success": false, "duration_ms": 779}
+2026-11-05T03:48:59.116Z | INFO     | 203.0.113.226 | user_2144 | {"action": "login", "method": "password", "success": false, "duration_ms": 257}
+2026-11-05T03:49:00.314Z | INFO     | 203.0.113.226 | user_2144 | {"action": "login", "method": "password", "success": false, "duration_ms": 243}
+2026-11-05T03:49:02.522Z | INFO     | 203.0.113.226 | user_2144 | {"action": "login", "method": "password", "success": false, "duration_ms": 189}
+2026-11-05T03:49:04.351Z | INFO     | 203.0.113.226 | user_2144 | {"action": "login", "method": "password", "success": false, "duration_ms": 123}
+2026-11-05T03:49:04.580Z | INFO     | 203.0.113.226 | user_2144 | {"action": "login", "method": "password", "success": true, "duration_ms": 177}
+2026-11-05T03:49:05.815Z | CRITICAL | 203.0.113.226 | user_2144 | {"event": "intrusion_detected", "attempts": 14, "target": "/admin/backup", "action_taken": "ip_blocked", "service": "payment-service"}
+2026-11-05T04:51:17.647Z | INFO     | 192.168.123.16 | user_3739 | {"action": "login", "method": "otp", "success": false, "duration_ms": 721}
+2026-11-05T04:51:32.004Z | INFO     | 192.168.123.16 | user_3739 | {"action": "login", "method": "otp", "success": true, "duration_ms": 737}
+2026-11-05T06:21:50.495Z | INFO     | 172.16.92.3   | user_5675 | {"action": "login", "method": "sso", "success": false, "duration_ms": 567}
+2026-11-05T06:21:58.546Z | INFO     | 172.16.92.3   | user_5675 | {"action": "login", "method": "sso", "success": true, "duration_ms": 309}
+2026-11-05T07:18:17.159Z | CRITICAL | 203.0.113.49  | user_2026 | {"event": "intrusion_detected", "attempts": 152, "target": "/admin/config", "action_taken": "ip_blocked", "service": "payment-service"}
+2026-11-05T07:27:35.940Z | INFO     | 10.199.144.60 | user_0074 | {"action": "login", "method": "token", "success": true, "duration_ms": 526}
+2026-11-05T07:34:55.037Z | WARNING  | 192.168.255.143 | user_0982 | {"action": "upload", "file": "contrat_client.docx", "size_mb": 46.7, "warning": "file size close to limit (50 MB)"}
+2026-11-05T08:22:39.046Z | INFO     | 10.225.17.87  | user_7084 | {"action": "login", "method": "password", "success": true, "duration_ms": 784}
+2026-11-05T09:46:18.764Z | INFO     | 192.168.100.9 | user_2832 | {"action": "login", "method": "otp", "success": true, "duration_ms": 468}
+2026-11-05T09:59:52.930Z | INFO     | 10.225.17.87  | user_7084 | {"action": "login", "method": "otp", "success": false, "duration_ms": 862}
+2026-11-05T09:59:58.676Z | INFO     | 10.225.17.87  | user_7084 | {"action": "login", "method": "otp", "success": true, "duration_ms": 651}
+2026-11-05T10:49:08.250Z | INFO     | 10.116.109.12 | user_5489 | {"action": "login", "method": "otp", "success": true, "duration_ms": 390}
+2026-11-05T11:05:33.716Z | INFO     | 10.81.151.246 | user_1859 | {"action": "login", "method": "sso", "success": true, "duration_ms": 364}
+2026-11-05T12:03:46.971Z | INFO     | 203.0.113.226 | user_4100 | {"action": "login", "method": "password", "success": false, "duration_ms": 150}
+2026-11-05T12:03:48.124Z | INFO     | 203.0.113.226 | user_4100 | {"action": "login", "method": "password", "success": false, "duration_ms": 249}
+2026-11-05T12:03:49.736Z | INFO     | 203.0.113.226 | user_4100 | {"action": "login", "method": "password", "success": false, "duration_ms": 855}
+2026-11-05T12:03:51.974Z | INFO     | 203.0.113.226 | user_4100 | {"action": "login", "method": "password", "success": false, "duration_ms": 413}
+2026-11-05T12:03:52.309Z | INFO     | 203.0.113.226 | user_4100 | {"action": "login", "method": "password", "success": false, "duration_ms": 111}
+2026-11-05T12:03:53.033Z | INFO     | 203.0.113.226 | user_4100 | {"action": "login", "method": "password", "success": false, "duration_ms": 319}
+2026-11-05T12:03:54.304Z | INFO     | 203.0.113.226 | user_4100 | {"action": "login", "method": "password", "success": false, "duration_ms": 768}
+2026-11-05T12:03:55.121Z | INFO     | 203.0.113.226 | user_4100 | {"action": "login", "method": "password", "success": false, "duration_ms": 616}
+2026-11-05T12:03:55.467Z | INFO     | 203.0.113.226 | user_4100 | {"action": "login", "method": "password", "success": false, "duration_ms": 579}
+2026-11-05T12:03:57.165Z | CRITICAL | 203.0.113.226 | user_4100 | {"event": "intrusion_detected", "attempts": 9, "target": "/api/v1/keys", "action_taken": "ip_blocked", "service": "auth-gateway"}
+2026-11-05T12:55:20.518Z | WARNING  | 192.168.151.33 | user_5959 | {"action": "upload", "file": "rapport_q3.pdf", "size_mb": 48.1, "warning": "file size close to limit (50 MB)"}
+2026-11-05T13:51:51.501Z | ERROR    | 203.0.113.148 | user_7211 | Database connection timeout after 30s while executing query on table 'sessions'
+2026-11-05T15:23:25.066Z | INFO     | 10.23.91.127  | user_2197 | {"action": "login", "method": "token", "success": true, "duration_ms": 815}
+2026-11-05T15:25:48.811Z | ERROR    | 203.0.113.148 | user_5959 | Database connection timeout after 30s while executing query on table 'sessions'
+2026-11-05T15:56:48.919Z | ERROR    | 172.16.108.24 | user_2447 | Database connection timeout after 30s while executing query on table 'sessions'
+2026-11-05T16:00:09.196Z | INFO     | 10.7.45.177   | user_0045 | {"action": "login", "method": "token", "success": true, "duration_ms": 376}
+2026-11-05T16:31:17.166Z | WARNING  | 192.168.194.79 | user_8407 | {"action": "upload", "file": "backup_db.sql", "size_mb": 47.1, "warning": "file size close to limit (50 MB)"}
+2026-11-05T17:32:26.586Z | INFO     | 172.16.40.88  | user_2144 | {"action": "login", "method": "password", "success": false, "duration_ms": 883}
+2026-11-05T17:32:31.288Z | INFO     | 172.16.40.88  | user_2144 | {"action": "login", "method": "password", "success": false, "duration_ms": 22}
+2026-11-05T17:32:34.556Z | INFO     | 172.16.40.88  | user_2144 | {"action": "login", "method": "password", "success": true, "duration_ms": 125}
+2026-11-05T18:50:25.592Z | INFO     | 192.168.255.143 | user_0982 | {"action": "login", "method": "token", "success": true, "duration_ms": 869}
+2026-11-05T19:15:32.408Z | WARNING  | 10.96.192.231 | user_1334 | {"action": "upload", "file": "export_ventes.csv", "size_mb": 45.9, "warning": "file size close to limit (50 MB)"}
+2026-11-05T20:27:14.832Z | WARNING  | 172.16.236.196 | user_1207 | {"action": "upload", "file": "backup_db.sql", "size_mb": 48.1, "warning": "file size close to limit (50 MB)"}
+2026-11-05T21:24:53.778Z | INFO     | 192.168.249.54 | user_3675 | {"action": "login", "method": "password", "success": false, "duration_ms": 774}
+2026-11-05T21:24:55.478Z | INFO     | 192.168.249.54 | user_3675 | {"action": "login", "method": "password", "success": false, "duration_ms": 48}
+2026-11-05T21:25:02.946Z | INFO     | 192.168.249.54 | user_3675 | {"action": "login", "method": "password", "success": true, "duration_ms": 809}
+2026-11-05T21:41:35.160Z | INFO     | 10.7.172.249  | user_1243 | {"action": "login", "method": "token", "success": true, "duration_ms": 577}
+2026-11-05T22:08:50.305Z | ERROR    | 10.116.109.12 | user_5489 | Database connection timeout after 30s while executing query on table 'users'
+2026-11-05T23:40:36.007Z | INFO     | 10.142.96.248 | user_0646 | {"action": "login", "method": "password", "success": true, "duration_ms": 447}
+2026-11-06T00:59:18.141Z | WARNING  | 172.16.169.35 | user_2026 | {"action": "upload", "file": "rapport_q3.pdf", "size_mb": 46.8, "warning": "file size close to limit (50 MB)"}
+2026-11-06T01:46:24.472Z | INFO     | 10.81.151.246 | user_1859 | {"action": "login", "method": "sso", "success": true, "duration_ms": 829}
+2026-11-06T02:23:18.838Z | INFO     | 172.16.236.196 | user_1207 | {"action": "login", "method": "password", "success": true, "duration_ms": 362}
+2026-11-06T03:45:33.602Z | INFO     | 172.16.213.108 | user_9883 | {"action": "login", "method": "otp", "success": true, "duration_ms": 341}
+2026-11-06T03:52:55.200Z | ERROR    | 192.168.255.143 | user_0982 | Database connection timeout after 30s while executing query on table 'products'
+2026-11-06T05:13:47.859Z | ERROR    | 203.0.113.226 | user_1859 | Database connection timeout after 30s while executing query on table 'orders'
+2026-11-06T06:08:42.247Z | INFO     | 172.16.40.88  | user_2144 | {"action": "login", "method": "otp", "success": true, "duration_ms": 254}
+2026-11-06T07:25:50.208Z | INFO     | 172.16.236.196 | user_1207 | {"action": "login", "method": "password", "success": true, "duration_ms": 635}
+2026-11-06T08:43:42.060Z | WARNING  | 192.168.150.225 | user_1966 | {"action": "upload", "file": "export_ventes.csv", "size_mb": 48.8, "warning": "file size close to limit (50 MB)"}
+2026-11-06T09:32:43.884Z | INFO     | 10.228.208.100 | user_3651 | {"action": "login", "method": "otp", "success": true, "duration_ms": 855}
+2026-11-06T10:37:50.639Z | ERROR    | 192.168.150.225 | user_1966 | Database connection timeout after 30s while executing query on table 'payments'
+2026-11-06T12:02:00.962Z | INFO     | 10.215.66.176 | user_0424 | {"action": "login", "method": "password", "success": true, "duration_ms": 693}
+2026-11-06T13:09:33.118Z | INFO     | 10.82.75.216  | user_1769 | {"action": "login", "method": "sso", "success": true, "duration_ms": 286}
+2026-11-06T13:22:17.985Z | INFO     | 192.168.151.33 | user_5959 | {"action": "login", "method": "otp", "success": true, "duration_ms": 88}
+2026-11-06T14:36:08.379Z | INFO     | 192.168.182.106 | user_2475 | {"action": "login", "method": "token", "success": true, "duration_ms": 590}
+2026-11-06T15:10:38.296Z | INFO     | 192.168.249.54 | user_3675 | {"action": "login", "method": "otp", "success": true, "duration_ms": 46}
+2026-11-06T15:45:50.605Z | INFO     | 10.225.17.87  | user_7084 | {"action": "login", "method": "token", "success": true, "duration_ms": 77}
+2026-11-06T15:50:23.872Z | INFO     | 192.168.87.248 | user_6675 | {"action": "login", "method": "password", "success": true, "duration_ms": 247}
+2026-11-06T16:37:34.801Z | WARNING  | 172.16.40.88  | user_2144 | {"action": "upload", "file": "rapport_q3.pdf", "size_mb": 48.4, "warning": "file size close to limit (50 MB)"}
+2026-11-06T17:59:09.020Z | INFO     | 172.16.189.141 | user_9523 | {"action": "login", "method": "password", "success": true, "duration_ms": 813}
+2026-11-06T19:01:52.954Z | INFO     | 203.0.113.226 | user_2832 | {"action": "login", "method": "password", "success": false, "duration_ms": 601}
+2026-11-06T19:01:54.635Z | INFO     | 203.0.113.226 | user_2832 | {"action": "login", "method": "password", "success": false, "duration_ms": 614}
+2026-11-06T19:01:56.390Z | INFO     | 203.0.113.226 | user_2832 | {"action": "login", "method": "password", "success": false, "duration_ms": 875}
+2026-11-06T19:01:57.875Z | INFO     | 203.0.113.226 | user_2832 | {"action": "login", "method": "password", "success": false, "duration_ms": 617}
+2026-11-06T19:01:59.883Z | INFO     | 203.0.113.226 | user_2832 | {"action": "login", "method": "password", "success": false, "duration_ms": 861}
+2026-11-06T19:02:02.082Z | INFO     | 203.0.113.226 | user_2832 | {"action": "login", "method": "password", "success": false, "duration_ms": 417}
+2026-11-06T19:02:04.209Z | INFO     | 203.0.113.226 | user_2832 | {"action": "login", "method": "password", "success": false, "duration_ms": 622}
+2026-11-06T19:02:05.914Z | INFO     | 203.0.113.226 | user_2832 | {"action": "login", "method": "password", "success": false, "duration_ms": 295}
+2026-11-06T19:02:08.256Z | INFO     | 203.0.113.226 | user_2832 | {"action": "login", "method": "password", "success": false, "duration_ms": 420}
+2026-11-06T19:02:09.107Z | INFO     | 203.0.113.226 | user_2832 | {"action": "login", "method": "password", "success": false, "duration_ms": 660}
+2026-11-06T19:02:11.408Z | INFO     | 203.0.113.226 | user_2832 | {"action": "login", "method": "password", "success": false, "duration_ms": 154}
+2026-11-06T19:02:11.976Z | CRITICAL | 203.0.113.226 | user_2832 | {"event": "intrusion_detected", "attempts": 11, "target": "/admin/config", "action_taken": "ip_blocked", "service": "auth-gateway"}
+2026-11-06T19:03:16.793Z | INFO     | 10.7.172.249  | user_1243 | {"action": "login", "method": "password", "success": false, "duration_ms": 496}
+2026-11-06T19:03:20.951Z | INFO     | 10.7.172.249  | user_1243 | {"action": "login", "method": "password", "success": false, "duration_ms": 826}
+2026-11-06T19:03:28.123Z | INFO     | 10.7.172.249  | user_1243 | {"action": "login", "method": "password", "success": false, "duration_ms": 540}
+2026-11-06T19:03:29.795Z | INFO     | 10.7.172.249  | user_1243 | {"action": "login", "method": "password", "success": false, "duration_ms": 192}
+2026-11-06T19:03:35.675Z | INFO     | 10.7.172.249  | user_1243 | {"action": "login", "method": "password", "success": true, "duration_ms": 455}
+2026-11-06T19:20:56.987Z | ERROR    | 10.82.75.216  | user_1769 | Database connection timeout after 30s while executing query on table 'products'
+2026-11-06T20:16:53.512Z | INFO     | 172.16.92.3   | user_5675 | {"action": "login", "method": "token", "success": false, "duration_ms": 382}
+2026-11-06T20:17:06.218Z | INFO     | 172.16.92.3   | user_5675 | {"action": "login", "method": "token", "success": true, "duration_ms": 446}
+2026-11-06T20:28:49.516Z | WARNING  | 10.116.109.12 | user_5489 | {"action": "upload", "file": "archive_logs.zip", "size_mb": 48.1, "warning": "file size close to limit (50 MB)"}
+2026-11-06T20:32:13.536Z | ERROR    | 203.0.113.226 | user_0982 | Database connection timeout after 30s while executing query on table 'orders'
+2026-11-06T21:20:29.258Z | INFO     | 172.16.101.60 | user_9291 | {"action": "login", "method": "sso", "success": true, "duration_ms": 647}
+2026-11-06T22:39:29.256Z | INFO     | 10.23.91.127  | user_2197 | {"action": "login", "method": "token", "success": true, "duration_ms": 531}
+2026-11-06T23:50:00.412Z | ERROR    | 172.16.40.88  | user_2144 | Database connection timeout after 30s while executing query on table 'products'
+2026-11-07T00:22:14.439Z | INFO     | 10.81.151.246 | user_1859 | {"action": "login", "method": "sso", "success": true, "duration_ms": 429}
+2026-11-07T01:54:49.283Z | INFO     | 10.225.17.87  | user_7084 | {"action": "login", "method": "sso", "success": true, "duration_ms": 524}
+2026-11-07T03:12:07.122Z | WARNING  | 172.16.15.142 | user_0232 | {"action": "upload", "file": "archive_logs.zip", "size_mb": 47.5, "warning": "file size close to limit (50 MB)"}
+2026-11-07T03:51:15.997Z | WARNING  | 192.168.182.106 | user_2475 | {"action": "upload", "file": "contrat_client.docx", "size_mb": 47.9, "warning": "file size close to limit (50 MB)"}
+2026-11-07T04:13:05.809Z | INFO     | 172.16.169.35 | user_2026 | {"action": "login", "method": "password", "success": false, "duration_ms": 832}
+2026-11-07T04:13:10.519Z | INFO     | 172.16.169.35 | user_2026 | {"action": "login", "method": "password", "success": false, "duration_ms": 176}
+2026-11-07T04:13:15.678Z | INFO     | 172.16.169.35 | user_2026 | {"action": "login", "method": "password", "success": false, "duration_ms": 306}
+2026-11-07T04:13:21.292Z | INFO     | 172.16.169.35 | user_2026 | {"action": "login", "method": "password", "success": false, "duration_ms": 442}
+2026-11-07T04:13:27.449Z | INFO     | 172.16.169.35 | user_2026 | {"action": "login", "method": "password", "success": true, "duration_ms": 604}
+2026-11-07T04:53:21.126Z | INFO     | 172.16.101.60 | user_9291 | {"action": "login", "method": "password", "success": true, "duration_ms": 433}
+2026-11-07T06:05:01.312Z | WARNING  | 172.16.108.24 | user_2447 | {"action": "upload", "file": "archive_logs.zip", "size_mb": 48.3, "warning": "file size close to limit (50 MB)"}
+2026-11-07T06:12:32.860Z | INFO     | 172.16.15.142 | user_0232 | {"action": "login", "method": "otp", "success": true, "duration_ms": 384}
+2026-11-07T06:32:44.113Z | ERROR    | 192.168.150.225 | user_1966 | Database connection timeout after 30s while executing query on table 'payments'
+2026-11-07T07:25:29.027Z | CRITICAL | 203.0.113.127 | user_9883 | {"event": "intrusion_detected", "attempts": 342, "target": "/admin/backup", "action_taken": "ip_blocked", "service": "api-gateway"}
+2026-11-07T08:46:48.196Z | INFO     | 192.168.150.225 | user_1966 | {"action": "login", "method": "otp", "success": true, "duration_ms": 781}
+2026-11-07T09:49:41.345Z | INFO     | 192.168.255.143 | user_0982 | {"action": "login", "method": "sso", "success": true, "duration_ms": 144}
+2026-11-07T11:00:10.872Z | WARNING  | 10.220.153.124 | user_3333 | {"action": "upload", "file": "factures_oct.pdf", "size_mb": 45.3, "warning": "file size close to limit (50 MB)"}
+2026-11-07T11:16:24.948Z | INFO     | 192.168.123.16 | user_3739 | {"action": "login", "method": "token", "success": true, "duration_ms": 57}
+2026-11-07T12:46:54.448Z | ERROR    | 172.16.169.35 | user_2026 | Database connection timeout after 30s while executing query on table 'products'
+2026-11-07T13:03:16.812Z | WARNING  | 192.168.84.190 | user_8453 | {"action": "upload", "file": "export_ventes.csv", "size_mb": 49.8, "warning": "file size close to limit (50 MB)"}
+2026-11-07T13:08:09.677Z | WARNING  | 10.7.45.177   | user_0045 | {"action": "upload", "file": "contrat_client.docx", "size_mb": 47.6, "warning": "file size close to limit (50 MB)"}
+2026-11-07T14:10:05.723Z | INFO     | 10.225.17.87  | user_7084 | {"action": "login", "method": "token", "success": true, "duration_ms": 586}
+2026-11-07T15:02:54.289Z | INFO     | 10.45.154.184 | user_4100 | {"action": "login", "method": "otp", "success": true, "duration_ms": 425}
+2026-11-07T16:07:31.776Z | ERROR    | 192.168.150.225 | user_1966 | Database connection timeout after 30s while executing query on table 'invoices'
+2026-11-07T16:07:37.660Z | INFO     | 192.168.249.54 | user_3675 | {"action": "login", "method": "sso", "success": true, "duration_ms": 203}
+2026-11-07T17:18:25.068Z | INFO     | 172.16.169.35 | user_2026 | {"action": "login", "method": "token", "success": true, "duration_ms": 342}
+2026-11-07T18:15:46.245Z | INFO     | 172.16.101.60 | user_9291 | {"action": "login", "method": "password", "success": true, "duration_ms": 501}
+2026-11-07T18:59:42.687Z | ERROR    | 172.16.101.60 | user_9291 | Database connection timeout after 30s while executing query on table 'products'
+2026-11-07T20:29:22.215Z | WARNING  | 10.225.17.87  | user_7084 | {"action": "upload", "file": "contrat_client.docx", "size_mb": 46.4, "warning": "file size close to limit (50 MB)"}
+2026-11-07T21:39:33.289Z | WARNING  | 172.16.15.142 | user_0232 | {"action": "upload", "file": "rapport_q3.pdf", "size_mb": 49.7, "warning": "file size close to limit (50 MB)"}
+2026-11-07T22:32:48.400Z | WARNING  | 172.16.236.196 | user_1207 | {"action": "upload", "file": "factures_oct.pdf", "size_mb": 48.3, "warning": "file size close to limit (50 MB)"}
+2026-11-07T22:53:15.547Z | WARNING  | 10.199.144.60 | user_0074 | {"action": "upload", "file": "export_ventes.csv", "size_mb": 45.1, "warning": "file size close to limit (50 MB)"}
+2026-11-08T00:11:33.020Z | INFO     | 10.228.208.100 | user_3651 | {"action": "login", "method": "sso", "success": true, "duration_ms": 119}
+2026-11-08T01:29:01.734Z | INFO     | 172.16.111.251 | user_8491 | {"action": "login", "method": "sso", "success": false, "duration_ms": 189}
+2026-11-08T01:29:13.877Z | INFO     | 172.16.111.251 | user_8491 | {"action": "login", "method": "sso", "success": true, "duration_ms": 532}
+2026-11-08T02:01:53.759Z | INFO     | 192.168.108.217 | user_7211 | {"action": "login", "method": "sso", "success": true, "duration_ms": 319}
+2026-11-08T03:25:26.436Z | INFO     | 192.168.194.79 | user_8407 | {"action": "login", "method": "sso", "success": true, "duration_ms": 97}
+2026-11-08T03:26:16.435Z | INFO     | 10.228.208.100 | user_3651 | {"action": "login", "method": "sso", "success": true, "duration_ms": 282}
+2026-11-08T04:27:18.037Z | INFO     | 10.116.109.12 | user_5489 | {"action": "login", "method": "password", "success": true, "duration_ms": 259}
+2026-11-08T05:18:34.466Z | WARNING  | 172.16.15.142 | user_0232 | {"action": "upload", "file": "archive_logs.zip", "size_mb": 46.9, "warning": "file size close to limit (50 MB)"}
+2026-11-08T05:55:59.088Z | INFO     | 172.16.40.88  | user_2144 | {"action": "login", "method": "sso", "success": true, "duration_ms": 743}
+2026-11-08T07:17:49.262Z | INFO     | 172.16.213.108 | user_9883 | {"action": "login", "method": "password", "success": true, "duration_ms": 728}
+2026-11-08T07:27:59.952Z | INFO     | 10.142.96.248 | user_0646 | {"action": "login", "method": "sso", "success": true, "duration_ms": 145}
+2026-11-08T07:42:07.252Z | INFO     | 172.16.108.24 | user_2447 | {"action": "login", "method": "sso", "success": true, "duration_ms": 44}
+2026-11-08T08:59:49.063Z | INFO     | 10.228.208.100 | user_3651 | {"action": "login", "method": "sso", "success": false, "duration_ms": 307}
+2026-11-08T09:00:04.020Z | INFO     | 10.228.208.100 | user_3651 | {"action": "login", "method": "sso", "success": true, "duration_ms": 617}
+2026-11-08T09:34:34.761Z | INFO     | 10.7.45.177   | user_0045 | {"action": "login", "method": "password", "success": true, "duration_ms": 112}
+2026-11-08T09:44:52.025Z | INFO     | 192.168.100.9 | user_2832 | {"action": "login", "method": "sso", "success": true, "duration_ms": 448}
+2026-11-08T10:30:12.916Z | INFO     | 10.81.151.246 | user_1859 | {"action": "login", "method": "password", "success": true, "duration_ms": 321}
+2026-11-08T10:43:55.266Z | INFO     | 192.168.100.9 | user_2832 | {"action": "login", "method": "sso", "success": true, "duration_ms": 881}
+2026-11-08T11:32:16.380Z | INFO     | 10.7.45.177   | user_0045 | {"action": "login", "method": "sso", "success": true, "duration_ms": 597}
+2026-11-08T11:42:47.252Z | INFO     | 172.16.189.141 | user_9523 | {"action": "login", "method": "otp", "success": true, "duration_ms": 119}
+2026-11-08T13:08:21.737Z | INFO     | 192.168.150.225 | user_1966 | {"action": "login", "method": "sso", "success": true, "duration_ms": 556}
+2026-11-08T13:54:11.786Z | WARNING  | 192.168.182.106 | user_2475 | {"action": "upload", "file": "bilan_2026.xlsx", "size_mb": 46.7, "warning": "file size close to limit (50 MB)"}
+2026-11-08T14:47:11.736Z | INFO     | 10.228.208.100 | user_3651 | {"action": "login", "method": "password", "success": true, "duration_ms": 754}
+2026-11-08T15:58:23.592Z | INFO     | 10.215.66.176 | user_0424 | {"action": "login", "method": "sso", "success": true, "duration_ms": 603}
+2026-11-08T17:29:45.736Z | INFO     | 192.168.182.106 | user_2475 | {"action": "login", "method": "sso", "success": true, "duration_ms": 128}
+2026-11-08T18:34:07.982Z | WARNING  | 192.168.255.143 | user_0982 | {"action": "upload", "file": "contrat_client.docx", "size_mb": 47.8, "warning": "file size close to limit (50 MB)"}
+2026-11-08T19:37:01.790Z | ERROR    | 10.29.4.57    | user_2780 | Database connection timeout after 30s while executing query on table 'invoices'
+2026-11-08T20:58:44.911Z | INFO     | 192.168.123.16 | user_3739 | {"action": "login", "method": "password", "success": true, "duration_ms": 724}
+2026-11-08T21:36:08.219Z | INFO     | 10.7.45.177   | user_0045 | {"action": "login", "method": "sso", "success": true, "duration_ms": 841}
+2026-11-08T21:51:51.961Z | WARNING  | 10.96.192.231 | user_1334 | {"action": "upload", "file": "presentation.pptx", "size_mb": 47.8, "warning": "file size close to limit (50 MB)"}
+2026-11-08T22:20:44.895Z | INFO     | 172.16.111.251 | user_8491 | {"action": "login", "method": "sso", "success": true, "duration_ms": 670}
+2026-11-08T23:05:28.050Z | WARNING  | 192.168.108.217 | user_7211 | {"action": "upload", "file": "contrat_client.docx", "size_mb": 47.7, "warning": "file size close to limit (50 MB)"}
+2026-11-09T00:14:03.140Z | ERROR    | 203.0.113.151 | user_5402 | Database connection timeout after 30s while executing query on table 'products'
+2026-11-09T00:53:10.532Z | INFO     | 10.81.151.246 | user_1859 | {"action": "login", "method": "otp", "success": true, "duration_ms": 205}
+2026-11-09T01:09:07.187Z | WARNING  | 172.16.169.35 | user_2026 | {"action": "upload", "file": "bilan_2026.xlsx", "size_mb": 46.9, "warning": "file size close to limit (50 MB)"}
+2026-11-09T01:11:10.086Z | INFO     | 172.16.189.141 | user_9523 | {"action": "login", "method": "password", "success": false, "duration_ms": 235}
+2026-11-09T01:11:24.833Z | INFO     | 172.16.189.141 | user_9523 | {"action": "login", "method": "password", "success": true, "duration_ms": 46}
+2026-11-09T01:34:47.216Z | WARNING  | 192.168.123.16 | user_3739 | {"action": "upload", "file": "contrat_client.docx", "size_mb": 45.1, "warning": "file size close to limit (50 MB)"}
+2026-11-09T02:59:20.101Z | ERROR    | 192.168.249.54 | user_3675 | Database connection timeout after 30s while executing query on table 'users'
+2026-11-09T04:18:28.829Z | INFO     | 192.168.20.49 | user_7545 | {"action": "login", "method": "token", "success": false, "duration_ms": 347}
+2026-11-09T04:18:36.032Z | INFO     | 192.168.20.49 | user_7545 | {"action": "login", "method": "token", "success": true, "duration_ms": 418}
+2026-11-09T04:33:56.657Z | INFO     | 172.16.85.165 | user_5402 | {"action": "login", "method": "otp", "success": true, "duration_ms": 642}
+2026-11-09T06:00:39.129Z | WARNING  | 10.228.208.100 | user_3651 | {"action": "upload", "file": "bilan_2026.xlsx", "size_mb": 48.9, "warning": "file size close to limit (50 MB)"}
+2026-11-09T06:13:07.400Z | INFO     | 172.16.85.165 | user_5402 | {"action": "login", "method": "otp", "success": true, "duration_ms": 463}
+2026-11-09T07:34:28.648Z | INFO     | 10.228.208.100 | user_3651 | {"action": "login", "method": "token", "success": true, "duration_ms": 692}
+2026-11-09T08:53:10.666Z | WARNING  | 172.16.169.35 | user_2026 | {"action": "upload", "file": "presentation.pptx", "size_mb": 45.3, "warning": "file size close to limit (50 MB)"}
+2026-11-09T09:50:19.650Z | INFO     | 192.168.20.49 | user_7545 | {"action": "login", "method": "sso", "success": false, "duration_ms": 530}
+2026-11-09T09:50:25.873Z | INFO     | 192.168.20.49 | user_7545 | {"action": "login", "method": "sso", "success": true, "duration_ms": 589}
+2026-11-09T10:05:35.671Z | INFO     | 192.168.20.49 | user_7545 | {"action": "login", "method": "password", "success": false, "duration_ms": 280}
+2026-11-09T10:05:41.000Z | INFO     | 192.168.20.49 | user_7545 | {"action": "login", "method": "password", "success": false, "duration_ms": 498}
+2026-11-09T10:05:46.409Z | INFO     | 192.168.20.49 | user_7545 | {"action": "login", "method": "password", "success": true, "duration_ms": 724}
+2026-11-09T11:27:26.547Z | INFO     | 192.168.108.217 | user_7211 | {"action": "login", "method": "token", "success": true, "duration_ms": 618}
+2026-11-09T12:02:48.619Z | INFO     | 172.16.40.88  | user_2144 | {"action": "login", "method": "sso", "success": true, "duration_ms": 331}
+2026-11-09T13:29:19.202Z | INFO     | 172.16.61.202 | user_1344 | {"action": "login", "method": "sso", "success": true, "duration_ms": 375}
+2026-11-09T14:15:52.257Z | ERROR    | 10.81.151.246 | user_1859 | Database connection timeout after 30s while executing query on table 'sessions'
+2026-11-09T14:23:14.308Z | INFO     | 172.16.169.35 | user_2026 | {"action": "login", "method": "otp", "success": true, "duration_ms": 229}
+2026-11-09T14:56:54.526Z | WARNING  | 192.168.84.190 | user_8453 | {"action": "upload", "file": "contrat_client.docx", "size_mb": 48.5, "warning": "file size close to limit (50 MB)"}
+2026-11-09T15:59:51.639Z | ERROR    | 192.168.20.49 | user_7545 | Database connection timeout after 30s while executing query on table 'payments'
+2026-11-09T16:23:00.107Z | INFO     | 10.199.144.60 | user_0074 | {"action": "login", "method": "password", "success": true, "duration_ms": 823}
+2026-11-09T16:59:21.168Z | INFO     | 172.16.111.251 | user_8491 | {"action": "login", "method": "sso", "success": true, "duration_ms": 148}
+2026-11-09T17:29:07.098Z | INFO     | 10.215.66.176 | user_0424 | {"action": "login", "method": "password", "success": true, "duration_ms": 827}
+2026-11-09T18:51:29.613Z | CRITICAL | 203.0.113.226 | user_3675 | {"event": "intrusion_detected", "attempts": 156, "target": "/internal/debug", "action_taken": "ip_blocked", "service": "api-gateway"}
+2026-11-09T19:56:37.079Z | INFO     | 10.220.153.124 | user_3333 | {"action": "login", "method": "otp", "success": true, "duration_ms": 281}
+2026-11-09T19:59:56.533Z | ERROR    | 172.16.189.141 | user_9523 | Database connection timeout after 30s while executing query on table 'invoices'
+2026-11-09T21:11:35.367Z | ERROR    | 10.7.172.249  | user_1243 | Database connection timeout after 30s while executing query on table 'sessions'
+2026-11-09T21:34:23.183Z | INFO     | 10.199.144.60 | user_0074 | {"action": "login", "method": "password", "success": true, "duration_ms": 857}
+2026-11-09T22:14:00.719Z | INFO     | 172.16.111.251 | user_8491 | {"action": "login", "method": "sso", "success": false, "duration_ms": 96}
+2026-11-09T22:14:08.035Z | INFO     | 172.16.111.251 | user_8491 | {"action": "login", "method": "sso", "success": true, "duration_ms": 851}
+2026-11-09T23:43:35.595Z | INFO     | 10.81.151.246 | user_1859 | {"action": "login", "method": "token", "success": false, "duration_ms": 900}
+2026-11-09T23:43:46.570Z | INFO     | 10.81.151.246 | user_1859 | {"action": "login", "method": "token", "success": true, "duration_ms": 78}
+2026-11-10T01:14:12.833Z | INFO     | 192.168.150.225 | user_1966 | {"action": "login", "method": "sso", "success": true, "duration_ms": 131}
+2026-11-10T02:33:13.868Z | INFO     | 172.16.111.251 | user_8491 | {"action": "login", "method": "otp", "success": true, "duration_ms": 565}
+2026-11-10T03:13:31.277Z | INFO     | 192.168.182.106 | user_2475 | {"action": "login", "method": "password", "success": false, "duration_ms": 328}
+2026-11-10T03:13:35.951Z | INFO     | 192.168.182.106 | user_2475 | {"action": "login", "method": "password", "success": false, "duration_ms": 674}
+2026-11-10T03:13:37.557Z | INFO     | 192.168.182.106 | user_2475 | {"action": "login", "method": "password", "success": false, "duration_ms": 650}
+2026-11-10T03:13:45.231Z | INFO     | 192.168.182.106 | user_2475 | {"action": "login", "method": "password", "success": true, "duration_ms": 274}
+2026-11-10T03:29:03.375Z | INFO     | 10.96.192.231 | user_1334 | {"action": "login", "method": "sso", "success": true, "duration_ms": 855}
+2026-11-10T04:21:27.273Z | INFO     | 192.168.255.143 | user_0982 | {"action": "login", "method": "password", "success": true, "duration_ms": 526}
+2026-11-10T05:13:57.011Z | INFO     | 10.220.153.124 | user_3333 | {"action": "login", "method": "otp", "success": true, "duration_ms": 607}
+2026-11-10T06:35:47.583Z | WARNING  | 192.168.150.225 | user_1966 | {"action": "upload", "file": "backup_db.sql", "size_mb": 47.0, "warning": "file size close to limit (50 MB)"}
+2026-11-10T07:10:13.849Z | INFO     | 192.168.108.217 | user_7211 | {"action": "login", "method": "sso", "success": true, "duration_ms": 624}
+2026-11-10T07:49:59.144Z | CRITICAL | 203.0.113.148 | user_0424 | {"event": "intrusion_detected", "attempts": 500, "target": "/admin/config", "action_taken": "account_locked", "service": "auth-gateway"}
+2026-11-10T08:14:11.142Z | INFO     | 10.82.75.216  | user_1769 | {"action": "login", "method": "sso", "success": true, "duration_ms": 290}
+2026-11-10T08:25:17.364Z | WARNING  | 192.168.255.143 | user_0982 | {"action": "upload", "file": "rapport_q3.pdf", "size_mb": 46.3, "warning": "file size close to limit (50 MB)"}
+2026-11-10T08:26:08.244Z | ERROR    | 203.0.113.148 | user_2780 | Database connection timeout after 30s while executing query on table 'users'
+2026-11-10T09:20:12.257Z | ERROR    | 172.16.108.24 | user_2447 | Database connection timeout after 30s while executing query on table 'orders'
+2026-11-10T09:43:09.084Z | INFO     | 172.16.101.60 | user_9291 | {"action": "login", "method": "password", "success": false, "duration_ms": 503}
+2026-11-10T09:43:14.925Z | INFO     | 172.16.101.60 | user_9291 | {"action": "login", "method": "password", "success": false, "duration_ms": 428}
+2026-11-10T09:43:22.090Z | INFO     | 172.16.101.60 | user_9291 | {"action": "login", "method": "password", "success": false, "duration_ms": 812}
+2026-11-10T09:43:24.478Z | INFO     | 172.16.101.60 | user_9291 | {"action": "login", "method": "password", "success": true, "duration_ms": 777}
+2026-11-10T10:37:06.960Z | WARNING  | 192.168.108.217 | user_7211 | {"action": "upload", "file": "bilan_2026.xlsx", "size_mb": 46.4, "warning": "file size close to limit (50 MB)"}
+2026-11-10T10:46:02.873Z | INFO     | 10.215.66.176 | user_0424 | {"action": "login", "method": "sso", "success": true, "duration_ms": 608}
+2026-11-10T10:54:05.798Z | WARNING  | 192.168.15.51 | user_8831 | {"action": "upload", "file": "archive_logs.zip", "size_mb": 48.2, "warning": "file size close to limit (50 MB)"}
+2026-11-10T11:34:54.854Z | INFO     | 192.168.100.9 | user_2832 | {"action": "login", "method": "otp", "success": true, "duration_ms": 247}
+2026-11-10T12:30:54.760Z | INFO     | 172.16.61.202 | user_1344 | {"action": "login", "method": "password", "success": true, "duration_ms": 551}
+2026-11-10T13:55:31.927Z | INFO     | 203.0.113.226 | user_7211 | {"action": "login", "method": "password", "success": false, "duration_ms": 404}
+2026-11-10T13:55:33.014Z | INFO     | 203.0.113.226 | user_7211 | {"action": "login", "method": "password", "success": false, "duration_ms": 73}
+2026-11-10T13:55:33.215Z | INFO     | 203.0.113.226 | user_7211 | {"action": "login", "method": "password", "success": false, "duration_ms": 332}
+2026-11-10T13:55:34.641Z | INFO     | 203.0.113.226 | user_7211 | {"action": "login", "method": "password", "success": false, "duration_ms": 179}
+2026-11-10T13:55:34.857Z | INFO     | 203.0.113.226 | user_7211 | {"action": "login", "method": "password", "success": false, "duration_ms": 618}
+2026-11-10T13:55:35.780Z | INFO     | 203.0.113.226 | user_7211 | {"action": "login", "method": "password", "success": false, "duration_ms": 86}
+2026-11-10T13:55:37.233Z | INFO     | 203.0.113.226 | user_7211 | {"action": "login", "method": "password", "success": false, "duration_ms": 285}
+2026-11-10T13:55:38.530Z | INFO     | 203.0.113.226 | user_7211 | {"action": "login", "method": "password", "success": false, "duration_ms": 635}
+2026-11-10T14:24:27.538Z | INFO     | 10.116.109.12 | user_5489 | {"action": "login", "method": "password", "success": true, "duration_ms": 569}
+2026-11-10T15:16:19.868Z | INFO     | 10.228.208.100 | user_3651 | {"action": "login", "method": "token", "success": true, "duration_ms": 186}
+2026-11-10T16:08:43.941Z | INFO     | 192.168.255.143 | user_0982 | {"action": "login", "method": "password", "success": true, "duration_ms": 888}
+2026-11-10T16:16:59.155Z | ERROR    | 172.16.108.24 | user_2447 | Database connection timeout after 30s while executing query on table 'payments'
+2026-11-10T16:31:33.354Z | INFO     | 192.168.194.79 | user_8407 | {"action": "login", "method": "token", "success": true, "duration_ms": 670}
+2026-11-10T17:32:03.825Z | INFO     | 10.225.17.87  | user_7084 | {"action": "login", "method": "password", "success": true, "duration_ms": 872}
+2026-11-10T18:55:13.489Z | ERROR    | 192.168.194.79 | user_8407 | Database connection timeout after 30s while executing query on table 'orders'
+2026-11-10T19:29:41.948Z | INFO     | 192.168.108.217 | user_7211 | {"action": "login", "method": "password", "success": true, "duration_ms": 549}
+2026-11-10T20:39:13.315Z | INFO     | 172.16.111.251 | user_8491 | {"action": "login", "method": "token", "success": true, "duration_ms": 571}
+2026-11-10T20:40:43.282Z | INFO     | 203.0.113.226 | user_0045 | {"action": "login", "method": "password", "success": false, "duration_ms": 728}
+2026-11-10T20:40:45.654Z | INFO     | 203.0.113.226 | user_0045 | {"action": "login", "method": "password", "success": false, "duration_ms": 225}
+2026-11-10T20:40:47.484Z | INFO     | 203.0.113.226 | user_0045 | {"action": "login", "method": "password", "success": false, "duration_ms": 769}
+2026-11-10T20:40:47.720Z | INFO     | 203.0.113.226 | user_0045 | {"action": "login", "method": "password", "success": false, "duration_ms": 85}
+2026-11-10T20:40:48.763Z | INFO     | 203.0.113.226 | user_0045 | {"action": "login", "method": "password", "success": false, "duration_ms": 770}
+2026-11-10T20:40:49.738Z | INFO     | 203.0.113.226 | user_0045 | {"action": "login", "method": "password", "success": false, "duration_ms": 20}
+2026-11-10T20:40:51.624Z | INFO     | 203.0.113.226 | user_0045 | {"action": "login", "method": "password", "success": false, "duration_ms": 606}
+2026-11-10T20:40:53.334Z | INFO     | 203.0.113.226 | user_0045 | {"action": "login", "method": "password", "success": false, "duration_ms": 460}
+2026-11-10T20:40:54.756Z | INFO     | 203.0.113.226 | user_0045 | {"action": "login", "method": "password", "success": false, "duration_ms": 548}
+2026-11-10T20:40:55.618Z | INFO     | 203.0.113.226 | user_0045 | {"action": "login", "method": "password", "success": false, "duration_ms": 56}
+2026-11-10T20:40:57.652Z | INFO     | 203.0.113.226 | user_0045 | {"action": "login", "method": "password", "success": false, "duration_ms": 439}
+2026-11-10T20:40:59.217Z | CRITICAL | 203.0.113.226 | user_0045 | {"event": "intrusion_detected", "attempts": 11, "target": "/admin/config", "action_taken": "ip_blocked", "service": "user-service"}
+2026-11-10T22:00:35.944Z | ERROR    | 203.0.113.39  | user_7545 | Database connection timeout after 30s while executing query on table 'orders'
+2026-11-10T23:17:10.050Z | INFO     | 192.168.255.143 | user_0982 | {"action": "login", "method": "otp", "success": true, "duration_ms": 553}
+2026-11-11T00:21:59.734Z | INFO     | 10.7.172.249  | user_1243 | {"action": "login", "method": "otp", "success": false, "duration_ms": 540}
+2026-11-11T00:22:10.685Z | INFO     | 10.7.172.249  | user_1243 | {"action": "login", "method": "otp", "success": true, "duration_ms": 375}
+2026-11-11T01:38:05.680Z | WARNING  | 10.7.172.249  | user_1243 | {"action": "upload", "file": "factures_oct.pdf", "size_mb": 45.7, "warning": "file size close to limit (50 MB)"}
+2026-11-11T02:08:16.370Z | WARNING  | 172.16.169.35 | user_2026 | {"action": "upload", "file": "presentation.pptx", "size_mb": 46.4, "warning": "file size close to limit (50 MB)"}
+2026-11-11T02:34:48.421Z | INFO     | 192.168.151.33 | user_5959 | {"action": "login", "method": "sso", "success": true, "duration_ms": 170}
+2026-11-11T02:46:22.719Z | CRITICAL | 203.0.113.39  | user_0074 | {"event": "intrusion_detected", "attempts": 396, "target": "/internal/debug", "action_taken": "account_locked", "service": "payment-service"}
+2026-11-11T03:56:05.773Z | INFO     | 192.168.84.190 | user_8453 | {"action": "login", "method": "token", "success": true, "duration_ms": 455}
+2026-11-11T04:19:16.398Z | INFO     | 172.16.111.251 | user_8491 | {"action": "login", "method": "otp", "success": true, "duration_ms": 851}
+2026-11-11T04:41:08.247Z | ERROR    | 172.16.101.60 | user_9291 | Database connection timeout after 30s while executing query on table 'sessions'
+2026-11-11T05:51:08.454Z | WARNING  | 192.168.87.248 | user_6675 | {"action": "upload", "file": "export_ventes.csv", "size_mb": 48.9, "warning": "file size close to limit (50 MB)"}
+2026-11-11T06:05:26.305Z | INFO     | 10.199.144.60 | user_0074 | {"action": "login", "method": "password", "success": true, "duration_ms": 678}
+2026-11-11T06:35:46.350Z | INFO     | 192.168.20.49 | user_7545 | {"action": "login", "method": "sso", "success": true, "duration_ms": 831}
+2026-11-11T07:26:36.491Z | WARNING  | 172.16.92.3   | user_5675 | {"action": "upload", "file": "export_ventes.csv", "size_mb": 48.5, "warning": "file size close to limit (50 MB)"}
+2026-11-11T07:35:16.468Z | ERROR    | 172.16.236.196 | user_1207 | Database connection timeout after 30s while executing query on table 'invoices'
+2026-11-11T07:49:21.384Z | INFO     | 203.0.113.148 | user_1769 | {"action": "login", "method": "password", "success": false, "duration_ms": 588}
+2026-11-11T07:49:21.920Z | INFO     | 203.0.113.148 | user_1769 | {"action": "login", "method": "password", "success": false, "duration_ms": 833}
+2026-11-11T07:49:23.108Z | INFO     | 203.0.113.148 | user_1769 | {"action": "login", "method": "password", "success": false, "duration_ms": 804}
+2026-11-11T07:49:23.249Z | INFO     | 203.0.113.148 | user_1769 | {"action": "login", "method": "password", "success": false, "duration_ms": 55}
+2026-11-11T07:49:25.363Z | INFO     | 203.0.113.148 | user_1769 | {"action": "login", "method": "password", "success": false, "duration_ms": 664}
+2026-11-11T07:49:26.995Z | INFO     | 203.0.113.148 | user_1769 | {"action": "login", "method": "password", "success": false, "duration_ms": 659}
+2026-11-11T07:49:29.358Z | INFO     | 203.0.113.148 | user_1769 | {"action": "login", "method": "password", "success": false, "duration_ms": 341}
+2026-11-11T07:49:31.019Z | CRITICAL | 203.0.113.148 | user_1769 | {"event": "intrusion_detected", "attempts": 7, "target": "/admin/backup", "action_taken": "ip_blocked", "service": "api-gateway"}
+2026-11-11T08:41:32.174Z | INFO     | 192.168.20.49 | user_7545 | {"action": "login", "method": "password", "success": true, "duration_ms": 275}
+2026-11-11T08:42:12.767Z | WARNING  | 172.16.108.24 | user_2447 | {"action": "upload", "file": "archive_logs.zip", "size_mb": 47.5, "warning": "file size close to limit (50 MB)"}
+2026-11-11T08:52:44.272Z | INFO     | 192.168.150.225 | user_1966 | {"action": "login", "method": "sso", "success": true, "duration_ms": 293}
+2026-11-11T10:09:28.068Z | WARNING  | 192.168.150.225 | user_1966 | {"action": "upload", "file": "rapport_q3.pdf", "size_mb": 47.7, "warning": "file size close to limit (50 MB)"}
+2026-11-11T11:21:54.775Z | INFO     | 192.168.15.51 | user_8831 | {"action": "login", "method": "password", "success": true, "duration_ms": 51}
+2026-11-11T11:22:32.810Z | INFO     | 10.7.45.177   | user_0045 | {"action": "login", "method": "otp", "success": true, "duration_ms": 312}
+2026-11-11T12:43:12.935Z | INFO     | 192.168.108.217 | user_7211 | {"action": "login", "method": "password", "success": true, "duration_ms": 545}
+2026-11-11T13:33:52.911Z | INFO     | 192.168.150.225 | user_1966 | {"action": "login", "method": "token", "success": true, "duration_ms": 733}
+2026-11-11T14:52:17.183Z | INFO     | 172.16.61.202 | user_1344 | {"action": "login", "method": "password", "success": false, "duration_ms": 805}
+2026-11-11T14:52:20.020Z | INFO     | 172.16.61.202 | user_1344 | {"action": "login", "method": "password", "success": false, "duration_ms": 74}
+2026-11-11T14:52:22.910Z | INFO     | 172.16.61.202 | user_1344 | {"action": "login", "method": "password", "success": false, "duration_ms": 727}
+2026-11-11T14:52:27.473Z | INFO     | 172.16.61.202 | user_1344 | {"action": "login", "method": "password", "success": false, "duration_ms": 225}
+2026-11-11T14:52:31.958Z | INFO     | 172.16.61.202 | user_1344 | {"action": "login", "method": "password", "success": true, "duration_ms": 539}
+2026-11-11T15:49:10.713Z | ERROR    | 172.16.61.202 | user_1344 | Database connection timeout after 30s while executing query on table 'invoices'
+2026-11-11T16:50:18.170Z | WARNING  | 172.16.92.3   | user_5675 | {"action": "upload", "file": "export_ventes.csv", "size_mb": 45.3, "warning": "file size close to limit (50 MB)"}
+2026-11-11T17:14:16.391Z | INFO     | 172.16.92.3   | user_5675 | {"action": "login", "method": "token", "success": true, "duration_ms": 608}
+2026-11-11T17:35:58.243Z | ERROR    | 172.16.40.88  | user_2144 | Database connection timeout after 30s while executing query on table 'payments'
+2026-11-11T17:53:31.259Z | INFO     | 10.29.4.57    | user_2780 | {"action": "login", "method": "token", "success": true, "duration_ms": 153}
+2026-11-11T18:28:56.555Z | INFO     | 172.16.40.88  | user_2144 | {"action": "login", "method": "otp", "success": true, "duration_ms": 763}
+2026-11-11T19:16:43.745Z | INFO     | 172.16.189.141 | user_9523 | {"action": "login", "method": "password", "success": true, "duration_ms": 247}
+2026-11-11T20:31:20.269Z | INFO     | 192.168.249.54 | user_3675 | {"action": "login", "method": "sso", "success": true, "duration_ms": 560}
+2026-11-11T20:51:33.936Z | INFO     | 172.16.169.35 | user_2026 | {"action": "login", "method": "otp", "success": false, "duration_ms": 411}
+2026-11-11T20:51:43.841Z | INFO     | 172.16.169.35 | user_2026 | {"action": "login", "method": "otp", "success": true, "duration_ms": 534}
+2026-11-11T21:21:45.468Z | ERROR    | 192.168.84.190 | user_8453 | Database connection timeout after 30s while executing query on table 'payments'
+2026-11-11T22:39:49.376Z | WARNING  | 172.16.236.196 | user_1207 | {"action": "upload", "file": "archive_logs.zip", "size_mb": 46.9, "warning": "file size close to limit (50 MB)"}
+2026-11-11T23:46:33.790Z | INFO     | 192.168.151.33 | user_5959 | {"action": "login", "method": "password", "success": true, "duration_ms": 747}
+2026-11-12T00:08:23.819Z | INFO     | 172.16.40.88  | user_2144 | {"action": "login", "method": "otp", "success": true, "duration_ms": 362}
+2026-11-12T01:14:27.715Z | ERROR    | 172.16.236.196 | user_1207 | Database connection timeout after 30s while executing query on table 'orders'
+2026-11-12T01:53:53.375Z | WARNING  | 10.23.91.127  | user_2197 | {"action": "upload", "file": "export_ventes.csv", "size_mb": 48.6, "warning": "file size close to limit (50 MB)"}
+2026-11-12T02:18:14.013Z | INFO     | 172.16.85.165 | user_5402 | {"action": "login", "method": "otp", "success": true, "duration_ms": 126}
+2026-11-12T02:34:56.517Z | INFO     | 10.7.45.177   | user_0045 | {"action": "login", "method": "sso", "success": true, "duration_ms": 24}
+2026-11-12T04:04:29.371Z | INFO     | 192.168.182.106 | user_2475 | {"action": "login", "method": "token", "success": true, "duration_ms": 694}
+2026-11-12T04:41:14.682Z | INFO     | 203.0.113.151 | user_0232 | {"action": "login", "method": "password", "success": false, "duration_ms": 485}
+2026-11-12T04:41:15.891Z | INFO     | 203.0.113.151 | user_0232 | {"action": "login", "method": "password", "success": false, "duration_ms": 33}
+2026-11-12T04:41:16.888Z | INFO     | 203.0.113.151 | user_0232 | {"action": "login", "method": "password", "success": false, "duration_ms": 185}
+2026-11-12T04:41:18.059Z | INFO     | 203.0.113.151 | user_0232 | {"action": "login", "method": "password", "success": false, "duration_ms": 59}
+2026-11-12T04:41:19.249Z | INFO     | 203.0.113.151 | user_0232 | {"action": "login", "method": "password", "success": false, "duration_ms": 454}
+2026-11-12T04:41:21.489Z | INFO     | 203.0.113.151 | user_0232 | {"action": "login", "method": "password", "success": false, "duration_ms": 710}
+2026-11-12T04:41:22.992Z | INFO     | 203.0.113.151 | user_0232 | {"action": "login", "method": "password", "success": false, "duration_ms": 877}
+2026-11-12T04:41:24.512Z | INFO     | 203.0.113.151 | user_0232 | {"action": "login", "method": "password", "success": false, "duration_ms": 899}
+2026-11-12T04:41:26.471Z | INFO     | 203.0.113.151 | user_0232 | {"action": "login", "method": "password", "success": false, "duration_ms": 244}
+2026-11-12T04:41:27.407Z | INFO     | 203.0.113.151 | user_0232 | {"action": "login", "method": "password", "success": false, "duration_ms": 539}
+2026-11-12T04:41:28.299Z | INFO     | 203.0.113.151 | user_0232 | {"action": "login", "method": "password", "success": true, "duration_ms": 134}
+2026-11-12T04:41:29.437Z | CRITICAL | 203.0.113.151 | user_0232 | {"event": "intrusion_detected", "attempts": 10, "target": "/admin/backup", "action_taken": "ip_blocked", "service": "user-service"}
+2026-11-12T05:25:01.899Z | INFO     | 172.16.61.202 | user_1344 | {"action": "login", "method": "password", "success": false, "duration_ms": 699}
+2026-11-12T05:25:16.794Z | INFO     | 172.16.61.202 | user_1344 | {"action": "login", "method": "password", "success": true, "duration_ms": 713}
+2026-11-12T06:10:41.897Z | INFO     | 172.16.85.165 | user_5402 | {"action": "login", "method": "password", "success": true, "duration_ms": 172}
+2026-11-12T07:23:00.959Z | INFO     | 192.168.84.190 | user_8453 | {"action": "login", "method": "password", "success": true, "duration_ms": 197}
+2026-11-12T07:39:22.343Z | INFO     | 192.168.151.33 | user_5959 | {"action": "login", "method": "otp", "success": true, "duration_ms": 883}
+2026-11-12T08:16:20.733Z | WARNING  | 192.168.151.33 | user_5959 | {"action": "upload", "file": "contrat_client.docx", "size_mb": 47.9, "warning": "file size close to limit (50 MB)"}
+2026-11-12T08:58:44.563Z | INFO     | 192.168.108.217 | user_7211 | {"action": "login", "method": "otp", "success": false, "duration_ms": 349}
+2026-11-12T08:58:53.352Z | INFO     | 192.168.108.217 | user_7211 | {"action": "login", "method": "otp", "success": true, "duration_ms": 168}
+2026-11-12T09:57:24.980Z | ERROR    | 203.0.113.49  | user_2144 | Database connection timeout after 30s while executing query on table 'products'
+2026-11-12T11:35:22.979Z | INFO     | 10.23.91.127  | user_2197 | {"action": "login", "method": "sso", "success": true, "duration_ms": 655}
+2026-11-12T12:47:54.977Z | INFO     | 192.168.84.190 | user_8453 | {"action": "login", "method": "otp", "success": true, "duration_ms": 641}
+2026-11-12T14:05:55.601Z | INFO     | 10.142.96.248 | user_0646 | {"action": "login", "method": "sso", "success": false, "duration_ms": 129}
+2026-11-12T14:06:01.472Z | INFO     | 10.142.96.248 | user_0646 | {"action": "login", "method": "sso", "success": true, "duration_ms": 679}
+2026-11-12T14:57:18.054Z | INFO     | 192.168.150.225 | user_1966 | {"action": "login", "method": "otp", "success": true, "duration_ms": 414}
+2026-11-12T16:17:27.907Z | INFO     | 172.16.85.165 | user_5402 | {"action": "login", "method": "password", "success": false, "duration_ms": 730}
+2026-11-12T16:17:31.106Z | INFO     | 172.16.85.165 | user_5402 | {"action": "login", "method": "password", "success": false, "duration_ms": 133}
+2026-11-12T16:17:36.773Z | INFO     | 172.16.85.165 | user_5402 | {"action": "login", "method": "password", "success": false, "duration_ms": 876}
+2026-11-12T16:17:38.959Z | INFO     | 172.16.85.165 | user_5402 | {"action": "login", "method": "password", "success": true, "duration_ms": 180}
+2026-11-12T17:18:40.253Z | INFO     | 172.16.111.251 | user_8491 | {"action": "login", "method": "otp", "success": true, "duration_ms": 302}
+2026-11-12T18:43:53.987Z | INFO     | 203.0.113.127 | user_1243 | {"action": "login", "method": "password", "success": false, "duration_ms": 630}
+2026-11-12T18:43:56.284Z | INFO     | 203.0.113.127 | user_1243 | {"action": "login", "method": "password", "success": false, "duration_ms": 670}
+2026-11-12T18:43:56.948Z | INFO     | 203.0.113.127 | user_1243 | {"action": "login", "method": "password", "success": false, "duration_ms": 251}
+2026-11-12T18:43:57.175Z | INFO     | 203.0.113.127 | user_1243 | {"action": "login", "method": "password", "success": false, "duration_ms": 357}
+2026-11-12T18:43:57.997Z | INFO     | 203.0.113.127 | user_1243 | {"action": "login", "method": "password", "success": false, "duration_ms": 257}
+2026-11-12T18:43:58.510Z | INFO     | 203.0.113.127 | user_1243 | {"action": "login", "method": "password", "success": false, "duration_ms": 813}
+2026-11-12T18:43:58.675Z | INFO     | 203.0.113.127 | user_1243 | {"action": "login", "method": "password", "success": false, "duration_ms": 582}
+2026-11-12T18:43:59.015Z | INFO     | 203.0.113.127 | user_1243 | {"action": "login", "method": "password", "success": false, "duration_ms": 208}
+2026-11-12T18:44:01.379Z | INFO     | 203.0.113.127 | user_1243 | {"action": "login", "method": "password", "success": false, "duration_ms": 419}
+2026-11-12T18:44:03.296Z | INFO     | 203.0.113.127 | user_1243 | {"action": "login", "method": "password", "success": false, "duration_ms": 605}
+2026-11-12T18:44:04.069Z | INFO     | 203.0.113.127 | user_1243 | {"action": "login", "method": "password", "success": false, "duration_ms": 222}
+2026-11-12T18:56:30.578Z | INFO     | 192.168.150.225 | user_1966 | {"action": "login", "method": "otp", "success": true, "duration_ms": 389}
+2026-11-12T19:39:10.942Z | INFO     | 10.29.4.57    | user_2780 | {"action": "login", "method": "otp", "success": true, "duration_ms": 361}
+2026-11-12T21:00:20.751Z | INFO     | 172.16.169.35 | user_2026 | {"action": "login", "method": "password", "success": true, "duration_ms": 335}
+2026-11-12T22:31:47.800Z | INFO     | 10.220.153.124 | user_3333 | {"action": "login", "method": "sso", "success": true, "duration_ms": 640}
+2026-11-13T00:11:11.278Z | WARNING  | 192.168.84.190 | user_8453 | {"action": "upload", "file": "presentation.pptx", "size_mb": 46.6, "warning": "file size close to limit (50 MB)"}
+2026-11-13T01:46:31.293Z | INFO     | 192.168.151.33 | user_5959 | {"action": "login", "method": "token", "success": true, "duration_ms": 825}
+2026-11-13T03:26:16.617Z | ERROR    | 10.215.66.176 | user_0424 | Database connection timeout after 30s while executing query on table 'orders'
+2026-11-13T04:11:09.587Z | INFO     | 192.168.100.9 | user_2832 | {"action": "login", "method": "token", "success": false, "duration_ms": 467}
+2026-11-13T04:11:14.881Z | INFO     | 192.168.100.9 | user_2832 | {"action": "login", "method": "token", "success": true, "duration_ms": 572}
+2026-11-13T05:17:44.707Z | INFO     | 192.168.100.9 | user_2832 | {"action": "login", "method": "password", "success": false, "duration_ms": 459}
+2026-11-13T05:17:48.530Z | INFO     | 192.168.100.9 | user_2832 | {"action": "login", "method": "password", "success": false, "duration_ms": 114}
+2026-11-13T05:17:56.381Z | INFO     | 192.168.100.9 | user_2832 | {"action": "login", "method": "password", "success": false, "duration_ms": 387}
+2026-11-13T05:18:01.229Z | INFO     | 192.168.100.9 | user_2832 | {"action": "login", "method": "password", "success": false, "duration_ms": 676}
+2026-11-13T05:18:07.500Z | INFO     | 192.168.100.9 | user_2832 | {"action": "login", "method": "password", "success": true, "duration_ms": 342}
+2026-11-13T05:34:38.312Z | INFO     | 192.168.15.51 | user_8831 | {"action": "login", "method": "password", "success": true, "duration_ms": 661}
+2026-11-13T07:07:08.345Z | ERROR    | 10.142.96.248 | user_0646 | Database connection timeout after 30s while executing query on table 'users'
+2026-11-13T08:32:19.881Z | ERROR    | 192.168.100.9 | user_2832 | Database connection timeout after 30s while executing query on table 'payments'
+2026-11-13T10:20:27.833Z | INFO     | 192.168.255.143 | user_0982 | {"action": "login", "method": "password", "success": true, "duration_ms": 392}
+2026-11-13T11:47:26.453Z | ERROR    | 192.168.182.106 | user_2475 | Database connection timeout after 30s while executing query on table 'products'
+2026-11-13T12:23:14.476Z | INFO     | 172.16.61.202 | user_1344 | {"action": "login", "method": "token", "success": true, "duration_ms": 357}
+2026-11-13T12:48:07.051Z | WARNING  | 172.16.92.3   | user_5675 | {"action": "upload", "file": "export_ventes.csv", "size_mb": 49.2, "warning": "file size close to limit (50 MB)"}
+2026-11-13T13:11:48.076Z | WARNING  | 192.168.255.143 | user_0982 | {"action": "upload", "file": "backup_db.sql", "size_mb": 48.7, "warning": "file size close to limit (50 MB)"}
+2026-11-13T13:16:12.652Z | WARNING  | 10.7.45.177   | user_0045 | {"action": "upload", "file": "bilan_2026.xlsx", "size_mb": 46.9, "warning": "file size close to limit (50 MB)"}
+2026-11-13T14:12:26.176Z | INFO     | 10.228.208.100 | user_3651 | {"action": "login", "method": "sso", "success": true, "duration_ms": 756}
+2026-11-13T16:00:40.136Z | INFO     | 172.16.111.251 | user_8491 | {"action": "login", "method": "sso", "success": true, "duration_ms": 863}
+2026-11-13T16:12:44.145Z | ERROR    | 192.168.255.143 | user_0982 | Database connection timeout after 30s while executing query on table 'users'
+2026-11-13T17:24:21.894Z | WARNING  | 10.96.192.231 | user_1334 | {"action": "upload", "file": "bilan_2026.xlsx", "size_mb": 46.2, "warning": "file size close to limit (50 MB)"}
+2026-11-13T18:35:16.419Z | INFO     | 172.16.111.251 | user_8491 | {"action": "login", "method": "password", "success": true, "duration_ms": 350}
+2026-11-13T19:07:13.591Z | INFO     | 172.16.108.24 | user_2447 | {"action": "login", "method": "sso", "success": true, "duration_ms": 535}
+2026-11-13T20:16:32.357Z | WARNING  | 192.168.20.49 | user_7545 | {"action": "upload", "file": "backup_db.sql", "size_mb": 46.1, "warning": "file size close to limit (50 MB)"}
+2026-11-13T20:21:30.949Z | INFO     | 172.16.15.142 | user_0232 | {"action": "login", "method": "token", "success": false, "duration_ms": 103}
+2026-11-13T20:21:36.347Z | INFO     | 172.16.15.142 | user_0232 | {"action": "login", "method": "token", "success": true, "duration_ms": 802}
+2026-11-13T21:26:16.285Z | ERROR    | 192.168.108.217 | user_7211 | Database connection timeout after 30s while executing query on table 'orders'
+2026-11-13T23:09:48.037Z | INFO     | 203.0.113.49  | user_9291 | {"action": "login", "method": "password", "success": false, "duration_ms": 778}
+2026-11-13T23:09:49.383Z | INFO     | 203.0.113.49  | user_9291 | {"action": "login", "method": "password", "success": false, "duration_ms": 565}
+2026-11-13T23:09:50.121Z | INFO     | 203.0.113.49  | user_9291 | {"action": "login", "method": "password", "success": false, "duration_ms": 201}
+2026-11-13T23:09:52.593Z | INFO     | 203.0.113.49  | user_9291 | {"action": "login", "method": "password", "success": false, "duration_ms": 328}
+2026-11-13T23:09:54.916Z | INFO     | 203.0.113.49  | user_9291 | {"action": "login", "method": "password", "success": false, "duration_ms": 245}
+2026-11-13T23:09:56.923Z | INFO     | 203.0.113.49  | user_9291 | {"action": "login", "method": "password", "success": false, "duration_ms": 821}
+2026-11-13T23:09:58.696Z | INFO     | 203.0.113.49  | user_9291 | {"action": "login", "method": "password", "success": false, "duration_ms": 132}
+2026-11-13T23:10:00.442Z | INFO     | 203.0.113.49  | user_9291 | {"action": "login", "method": "password", "success": false, "duration_ms": 722}
+2026-11-13T23:10:01.663Z | INFO     | 203.0.113.49  | user_9291 | {"action": "login", "method": "password", "success": false, "duration_ms": 560}
+2026-11-13T23:10:02.711Z | INFO     | 203.0.113.49  | user_9291 | {"action": "login", "method": "password", "success": false, "duration_ms": 442}
+2026-11-13T23:10:03.898Z | INFO     | 203.0.113.49  | user_9291 | {"action": "login", "method": "password", "success": false, "duration_ms": 709}
+2026-11-14T00:26:09.707Z | WARNING  | 10.228.208.100 | user_3651 | {"action": "upload", "file": "presentation.pptx", "size_mb": 45.6, "warning": "file size close to limit (50 MB)"}
+2026-11-14T02:05:30.955Z | INFO     | 192.168.150.225 | user_1966 | {"action": "login", "method": "token", "success": true, "duration_ms": 177}
+2026-11-14T03:13:32.044Z | ERROR    | 192.168.255.143 | user_0982 | Database connection timeout after 30s while executing query on table 'invoices'
+2026-11-14T03:33:55.841Z | ERROR    | 192.168.87.248 | user_6675 | Database connection timeout after 30s while executing query on table 'invoices'
+2026-11-14T03:36:17.415Z | INFO     | 10.7.172.249  | user_1243 | {"action": "login", "method": "password", "success": true, "duration_ms": 627}
+2026-11-14T03:41:39.562Z | CRITICAL | 203.0.113.127 | user_2475 | {"event": "intrusion_detected", "attempts": 423, "target": "/internal/debug", "action_taken": "account_locked", "service": "auth-gateway"}
+2026-11-14T05:29:13.841Z | INFO     | 192.168.100.9 | user_2832 | {"action": "login", "method": "sso", "success": true, "duration_ms": 178}
+2026-11-14T06:23:56.160Z | WARNING  | 172.16.61.202 | user_1344 | {"action": "upload", "file": "rapport_q3.pdf", "size_mb": 48.2, "warning": "file size close to limit (50 MB)"}
+2026-11-14T07:09:11.939Z | INFO     | 172.16.92.3   | user_5675 | {"action": "login", "method": "sso", "success": true, "duration_ms": 757}
+2026-11-14T07:48:24.960Z | INFO     | 10.23.91.127  | user_2197 | {"action": "login", "method": "password", "success": true, "duration_ms": 463}
+2026-11-14T08:18:59.571Z | ERROR    | 192.168.100.9 | user_2832 | Database connection timeout after 30s while executing query on table 'users'
+2026-11-14T09:02:23.783Z | ERROR    | 172.16.85.165 | user_5402 | Database connection timeout after 30s while executing query on table 'users'
+2026-11-14T10:34:45.507Z | INFO     | 172.16.111.251 | user_8491 | {"action": "login", "method": "otp", "success": true, "duration_ms": 150}
+2026-11-14T11:46:14.359Z | INFO     | 172.16.169.35 | user_2026 | {"action": "login", "method": "token", "success": true, "duration_ms": 452}
+2026-11-14T12:54:49.554Z | INFO     | 172.16.236.196 | user_1207 | {"action": "login", "method": "token", "success": true, "duration_ms": 899}
+2026-11-14T13:40:47.874Z | INFO     | 172.16.85.165 | user_5402 | {"action": "login", "method": "token", "success": true, "duration_ms": 38}
+2026-11-14T14:43:31.060Z | INFO     | 192.168.151.33 | user_5959 | {"action": "login", "method": "token", "success": true, "duration_ms": 579}
+2026-11-14T16:25:39.431Z | INFO     | 203.0.113.148 | user_0424 | {"action": "login", "method": "password", "success": false, "duration_ms": 24}
+2026-11-14T16:25:41.161Z | INFO     | 203.0.113.148 | user_0424 | {"action": "login", "method": "password", "success": false, "duration_ms": 116}
+2026-11-14T16:25:42.855Z | INFO     | 203.0.113.148 | user_0424 | {"action": "login", "method": "password", "success": false, "duration_ms": 378}
+2026-11-14T16:25:45.117Z | INFO     | 203.0.113.148 | user_0424 | {"action": "login", "method": "password", "success": false, "duration_ms": 537}
+2026-11-14T16:25:45.429Z | INFO     | 203.0.113.148 | user_0424 | {"action": "login", "method": "password", "success": false, "duration_ms": 212}
+2026-11-14T16:25:46.464Z | INFO     | 203.0.113.148 | user_0424 | {"action": "login", "method": "password", "success": false, "duration_ms": 35}
+2026-11-14T16:25:48.525Z | INFO     | 203.0.113.148 | user_0424 | {"action": "login", "method": "password", "success": false, "duration_ms": 68}
+2026-11-14T16:25:49.907Z | INFO     | 203.0.113.148 | user_0424 | {"action": "login", "method": "password", "success": false, "duration_ms": 161}
+2026-11-14T16:25:51.114Z | INFO     | 203.0.113.148 | user_0424 | {"action": "login", "method": "password", "success": false, "duration_ms": 624}
+2026-11-14T16:25:52.388Z | INFO     | 203.0.113.148 | user_0424 | {"action": "login", "method": "password", "success": false, "duration_ms": 302}
+2026-11-14T16:25:53.757Z | INFO     | 203.0.113.148 | user_0424 | {"action": "login", "method": "password", "success": false, "duration_ms": 194}
+2026-11-14T16:25:54.759Z | INFO     | 203.0.113.148 | user_0424 | {"action": "login", "method": "password", "success": false, "duration_ms": 48}
+2026-11-14T16:25:55.135Z | CRITICAL | 203.0.113.148 | user_0424 | {"event": "intrusion_detected", "attempts": 12, "target": "/api/v1/keys", "action_taken": "ip_blocked", "service": "api-gateway"}
+2026-11-14T17:41:53.967Z | INFO     | 10.7.45.177   | user_0045 | {"action": "login", "method": "otp", "success": true, "duration_ms": 564}
+2026-11-14T18:10:17.292Z | WARNING  | 172.16.236.196 | user_1207 | {"action": "upload", "file": "bilan_2026.xlsx", "size_mb": 46.8, "warning": "file size close to limit (50 MB)"}
+2026-11-14T18:13:44.502Z | ERROR    | 203.0.113.49  | user_2832 | Database connection timeout after 30s while executing query on table 'invoices'
+2026-11-14T19:05:50.062Z | INFO     | 10.228.208.100 | user_3651 | {"action": "login", "method": "password", "success": false, "duration_ms": 246}
+2026-11-14T19:05:56.701Z | INFO     | 10.228.208.100 | user_3651 | {"action": "login", "method": "password", "success": false, "duration_ms": 119}
+2026-11-14T19:05:58.688Z | INFO     | 10.228.208.100 | user_3651 | {"action": "login", "method": "password", "success": true, "duration_ms": 817}
+2026-11-14T19:10:12.237Z | CRITICAL | 203.0.113.148 | user_0424 | {"event": "intrusion_detected", "attempts": 215, "target": "/api/v1/keys", "action_taken": "ip_blocked", "service": "api-gateway"}
+2026-11-14T20:24:33.930Z | WARNING  | 192.168.84.190 | user_8453 | {"action": "upload", "file": "presentation.pptx", "size_mb": 47.0, "warning": "file size close to limit (50 MB)"}
+2026-11-14T21:37:44.797Z | INFO     | 192.168.150.225 | user_1966 | {"action": "login", "method": "sso", "success": true, "duration_ms": 327}
+2026-11-14T22:23:06.419Z | INFO     | 172.16.101.60 | user_9291 | {"action": "login", "method": "token", "success": true, "duration_ms": 812}
+2026-11-14T23:23:27.963Z | WARNING  | 192.168.182.106 | user_2475 | {"action": "upload", "file": "archive_logs.zip", "size_mb": 48.8, "warning": "file size close to limit (50 MB)"}
+2026-11-15T01:13:16.786Z | INFO     | 10.220.153.124 | user_3333 | {"action": "login", "method": "password", "success": true, "duration_ms": 196}
+2026-11-15T02:20:29.476Z | INFO     | 10.116.109.12 | user_5489 | {"action": "login", "method": "otp", "success": true, "duration_ms": 123}
+2026-11-15T02:48:33.029Z | INFO     | 10.96.192.231 | user_1334 | {"action": "login", "method": "password", "success": true, "duration_ms": 344}
+2026-11-15T04:10:19.685Z | ERROR    | 172.16.61.202 | user_1344 | Database connection timeout after 30s while executing query on table 'products'
+2026-11-15T04:57:02.584Z | INFO     | 10.81.151.246 | user_1859 | {"action": "login", "method": "token", "success": true, "duration_ms": 853}
+2026-11-15T05:03:57.089Z | INFO     | 10.29.4.57    | user_2780 | {"action": "login", "method": "password", "success": true, "duration_ms": 860}
+2026-11-15T06:49:26.818Z | INFO     | 10.228.208.100 | user_3651 | {"action": "login", "method": "otp", "success": false, "duration_ms": 867}
+2026-11-15T06:49:34.916Z | INFO     | 10.228.208.100 | user_3651 | {"action": "login", "method": "otp", "success": true, "duration_ms": 867}
+2026-11-15T08:18:24.578Z | INFO     | 10.199.144.60 | user_0074 | {"action": "login", "method": "password", "success": true, "duration_ms": 383}
+2026-11-15T09:17:42.590Z | INFO     | 172.16.236.196 | user_1207 | {"action": "login", "method": "sso", "success": true, "duration_ms": 724}
+2026-11-15T10:10:05.683Z | WARNING  | 192.168.15.51 | user_8831 | {"action": "upload", "file": "backup_db.sql", "size_mb": 48.2, "warning": "file size close to limit (50 MB)"}
+2026-11-15T11:40:53.838Z | CRITICAL | 203.0.113.151 | user_8453 | {"event": "intrusion_detected", "attempts": 361, "target": "/admin/config", "action_taken": "ip_blocked", "service": "api-gateway"}
+2026-11-15T12:53:08.866Z | INFO     | 172.16.92.3   | user_5675 | {"action": "login", "method": "password", "success": false, "duration_ms": 335}
+2026-11-15T12:53:14.912Z | INFO     | 172.16.92.3   | user_5675 | {"action": "login", "method": "password", "success": false, "duration_ms": 258}
+2026-11-15T12:53:18.861Z | INFO     | 172.16.92.3   | user_5675 | {"action": "login", "method": "password", "success": false, "duration_ms": 58}
+2026-11-15T12:53:26.801Z | INFO     | 172.16.92.3   | user_5675 | {"action": "login", "method": "password", "success": true, "duration_ms": 802}
+2026-11-15T13:34:00.252Z | INFO     | 172.16.236.196 | user_1207 | {"action": "login", "method": "password", "success": true, "duration_ms": 747}
+2026-11-15T13:41:30.070Z | INFO     | 10.228.208.100 | user_3651 | {"action": "login", "method": "sso", "success": true, "duration_ms": 524}
+2026-11-15T14:41:25.082Z | ERROR    | 192.168.150.225 | user_1966 | Database connection timeout after 30s while executing query on table 'invoices'
+2026-11-15T14:50:33.670Z | ERROR    | 203.0.113.148 | user_1207 | Database connection timeout after 30s while executing query on table 'payments'
+2026-11-15T15:55:08.017Z | INFO     | 172.16.169.35 | user_2026 | {"action": "login", "method": "password", "success": true, "duration_ms": 68}
+2026-11-15T15:56:34.734Z | WARNING  | 172.16.189.141 | user_9523 | {"action": "upload", "file": "factures_oct.pdf", "size_mb": 47.7, "warning": "file size close to limit (50 MB)"}
+2026-11-15T17:39:21.885Z | CRITICAL | 203.0.113.127 | user_1243 | {"event": "intrusion_detected", "attempts": 312, "target": "/internal/debug", "action_taken": "ip_blocked", "service": "user-service"}
+2026-11-15T19:34:35.173Z | INFO     | 10.215.66.176 | user_0424 | {"action": "login", "method": "otp", "success": true, "duration_ms": 627}
+2026-11-15T20:40:32.451Z | INFO     | 172.16.85.165 | user_5402 | {"action": "login", "method": "password", "success": true, "duration_ms": 212}
+2026-11-15T22:09:14.022Z | INFO     | 192.168.108.217 | user_7211 | {"action": "login", "method": "password", "success": true, "duration_ms": 463}
+2026-11-15T23:02:47.748Z | ERROR    | 203.0.113.39  | user_3333 | Database connection timeout after 30s while executing query on table 'users'
+2026-11-15T23:07:24.370Z | INFO     | 192.168.194.79 | user_8407 | {"action": "login", "method": "otp", "success": true, "duration_ms": 283}
+2026-11-16T00:58:27.695Z | INFO     | 10.7.172.249  | user_1243 | {"action": "login", "method": "otp", "success": true, "duration_ms": 666}
+2026-11-16T02:05:55.823Z | INFO     | 10.199.144.60 | user_0074 | {"action": "login", "method": "sso", "success": true, "duration_ms": 286}
+2026-11-16T03:10:20.511Z | WARNING  | 10.220.153.124 | user_3333 | {"action": "upload", "file": "factures_oct.pdf", "size_mb": 46.6, "warning": "file size close to limit (50 MB)"}
+2026-11-16T04:30:54.823Z | ERROR    | 10.7.172.249  | user_1243 | Database connection timeout after 30s while executing query on table 'payments'
+2026-11-16T05:55:16.509Z | INFO     | 192.168.249.54 | user_3675 | {"action": "login", "method": "token", "success": true, "duration_ms": 660}
+2026-11-16T07:13:40.905Z | INFO     | 203.0.113.226 | user_0424 | {"action": "login", "method": "password", "success": false, "duration_ms": 40}
+2026-11-16T07:13:42.146Z | INFO     | 203.0.113.226 | user_0424 | {"action": "login", "method": "password", "success": false, "duration_ms": 57}
+2026-11-16T07:13:44.539Z | INFO     | 203.0.113.226 | user_0424 | {"action": "login", "method": "password", "success": false, "duration_ms": 796}
+2026-11-16T07:13:46.244Z | INFO     | 203.0.113.226 | user_0424 | {"action": "login", "method": "password", "success": false, "duration_ms": 174}
+2026-11-16T07:13:48.271Z | INFO     | 203.0.113.226 | user_0424 | {"action": "login", "method": "password", "success": false, "duration_ms": 309}
+2026-11-16T07:13:49.282Z | INFO     | 203.0.113.226 | user_0424 | {"action": "login", "method": "password", "success": false, "duration_ms": 452}
+2026-11-16T07:13:50.705Z | INFO     | 203.0.113.226 | user_0424 | {"action": "login", "method": "password", "success": false, "duration_ms": 687}
+2026-11-16T07:13:51.120Z | INFO     | 203.0.113.226 | user_0424 | {"action": "login", "method": "password", "success": false, "duration_ms": 771}
+2026-11-16T07:13:51.522Z | INFO     | 203.0.113.226 | user_0424 | {"action": "login", "method": "password", "success": false, "duration_ms": 141}
+2026-11-16T07:13:52.461Z | INFO     | 203.0.113.226 | user_0424 | {"action": "login", "method": "password", "success": false, "duration_ms": 605}
+2026-11-16T07:13:54.463Z | INFO     | 203.0.113.226 | user_0424 | {"action": "login", "method": "password", "success": false, "duration_ms": 202}
+2026-11-16T07:13:55.426Z | INFO     | 203.0.113.226 | user_0424 | {"action": "login", "method": "password", "success": false, "duration_ms": 706}
+2026-11-16T07:13:57.277Z | CRITICAL | 203.0.113.226 | user_0424 | {"event": "intrusion_detected", "attempts": 12, "target": "/api/v1/keys", "action_taken": "ip_blocked", "service": "payment-service"}
+2026-11-16T08:22:50.809Z | INFO     | 10.199.144.60 | user_0074 | {"action": "login", "method": "sso", "success": true, "duration_ms": 769}
+2026-11-16T08:45:54.002Z | INFO     | 10.7.172.249  | user_1243 | {"action": "login", "method": "token", "success": true, "duration_ms": 383}
+2026-11-16T09:36:16.606Z | ERROR    | 10.23.91.127  | user_2197 | Database connection timeout after 30s while executing query on table 'orders'
+2026-11-16T11:18:07.584Z | INFO     | 10.29.4.57    | user_2780 | {"action": "login", "method": "password", "success": false, "duration_ms": 61}
+2026-11-16T11:18:15.531Z | INFO     | 10.29.4.57    | user_2780 | {"action": "login", "method": "password", "success": false, "duration_ms": 270}
+2026-11-16T11:18:20.472Z | INFO     | 10.29.4.57    | user_2780 | {"action": "login", "method": "password", "success": false, "duration_ms": 744}
+2026-11-16T11:18:23.756Z | INFO     | 10.29.4.57    | user_2780 | {"action": "login", "method": "password", "success": false, "duration_ms": 131}
+2026-11-16T11:18:26.025Z | INFO     | 10.29.4.57    | user_2780 | {"action": "login", "method": "password", "success": true, "duration_ms": 490}
+2026-11-16T12:55:47.407Z | ERROR    | 192.168.123.16 | user_3739 | Database connection timeout after 30s while executing query on table 'invoices'
+2026-11-16T14:04:37.164Z | WARNING  | 192.168.123.16 | user_3739 | {"action": "upload", "file": "archive_logs.zip", "size_mb": 47.7, "warning": "file size close to limit (50 MB)"}
+2026-11-16T14:34:26.602Z | INFO     | 192.168.255.143 | user_0982 | {"action": "login", "method": "sso", "success": true, "duration_ms": 581}
+2026-11-16T15:29:51.053Z | INFO     | 172.16.108.24 | user_2447 | {"action": "login", "method": "password", "success": true, "duration_ms": 557}
+2026-11-16T15:32:49.413Z | CRITICAL | 203.0.113.49  | user_6675 | {"event": "intrusion_detected", "attempts": 420, "target": "/internal/debug", "action_taken": "account_locked", "service": "api-gateway"}
+2026-11-16T16:44:06.469Z | ERROR    | 192.168.15.51 | user_8831 | Database connection timeout after 30s while executing query on table 'products'
+2026-11-16T17:40:34.974Z | INFO     | 10.199.144.60 | user_0074 | {"action": "login", "method": "sso", "success": true, "duration_ms": 195}
+2026-11-16T18:03:04.619Z | INFO     | 172.16.101.60 | user_9291 | {"action": "login", "method": "password", "success": false, "duration_ms": 511}
+2026-11-16T18:03:12.278Z | INFO     | 172.16.101.60 | user_9291 | {"action": "login", "method": "password", "success": false, "duration_ms": 634}
+2026-11-16T18:03:14.279Z | INFO     | 172.16.101.60 | user_9291 | {"action": "login", "method": "password", "success": false, "duration_ms": 80}
+2026-11-16T18:03:18.344Z | INFO     | 172.16.101.60 | user_9291 | {"action": "login", "method": "password", "success": false, "duration_ms": 655}
+2026-11-16T18:03:21.734Z | INFO     | 172.16.101.60 | user_9291 | {"action": "login", "method": "password", "success": true, "duration_ms": 741}
+2026-11-16T19:01:26.162Z | INFO     | 172.16.108.24 | user_2447 | {"action": "login", "method": "token", "success": true, "duration_ms": 380}
+2026-11-16T20:55:20.710Z | INFO     | 172.16.189.141 | user_9523 | {"action": "login", "method": "sso", "success": true, "duration_ms": 210}
+2026-11-16T21:59:50.927Z | INFO     | 172.16.101.60 | user_9291 | {"action": "login", "method": "sso", "success": false, "duration_ms": 267}
+2026-11-16T21:59:53.856Z | INFO     | 172.16.101.60 | user_9291 | {"action": "login", "method": "sso", "success": true, "duration_ms": 672}
+2026-11-16T23:14:59.482Z | INFO     | 10.29.4.57    | user_2780 | {"action": "login", "method": "password", "success": true, "duration_ms": 191}
+2026-11-17T00:42:27.000Z | INFO     | 10.228.208.100 | user_3651 | {"action": "login", "method": "sso", "success": true, "duration_ms": 574}
+2026-11-17T02:05:10.575Z | INFO     | 10.199.144.60 | user_0074 | {"action": "login", "method": "token", "success": true, "duration_ms": 365}
+2026-11-17T02:06:34.346Z | WARNING  | 10.220.153.124 | user_3333 | {"action": "upload", "file": "archive_logs.zip", "size_mb": 46.5, "warning": "file size close to limit (50 MB)"}
+2026-11-17T03:07:29.535Z | INFO     | 172.16.111.251 | user_8491 | {"action": "login", "method": "password", "success": true, "duration_ms": 216}
+2026-11-17T04:14:39.968Z | WARNING  | 10.7.45.177   | user_0045 | {"action": "upload", "file": "backup_db.sql", "size_mb": 48.2, "warning": "file size close to limit (50 MB)"}
+2026-11-17T04:40:58.962Z | WARNING  | 192.168.108.217 | user_7211 | {"action": "upload", "file": "archive_logs.zip", "size_mb": 45.1, "warning": "file size close to limit (50 MB)"}
+2026-11-17T06:20:25.657Z | INFO     | 10.96.192.231 | user_1334 | {"action": "login", "method": "password", "success": true, "duration_ms": 699}
+2026-11-17T06:30:28.638Z | WARNING  | 192.168.123.16 | user_3739 | {"action": "upload", "file": "contrat_client.docx", "size_mb": 47.1, "warning": "file size close to limit (50 MB)"}
+2026-11-17T06:48:04.311Z | INFO     | 10.199.144.60 | user_0074 | {"action": "login", "method": "password", "success": true, "duration_ms": 527}
+2026-11-17T08:16:52.337Z | INFO     | 172.16.189.141 | user_9523 | {"action": "login", "method": "sso", "success": true, "duration_ms": 625}
+2026-11-17T08:30:15.777Z | INFO     | 10.142.96.248 | user_0646 | {"action": "login", "method": "token", "success": false, "duration_ms": 478}
+2026-11-17T08:30:24.662Z | INFO     | 10.142.96.248 | user_0646 | {"action": "login", "method": "token", "success": true, "duration_ms": 618}
+2026-11-17T09:48:23.982Z | ERROR    | 10.142.96.248 | user_0646 | Database connection timeout after 30s while executing query on table 'invoices'
+2026-11-17T11:14:16.436Z | INFO     | 10.7.45.177   | user_0045 | {"action": "login", "method": "password", "success": true, "duration_ms": 811}
+2026-11-17T11:52:44.019Z | WARNING  | 10.23.91.127  | user_2197 | {"action": "upload", "file": "export_ventes.csv", "size_mb": 48.7, "warning": "file size close to limit (50 MB)"}
+2026-11-17T13:42:16.385Z | INFO     | 192.168.123.16 | user_3739 | {"action": "login", "method": "sso", "success": true, "duration_ms": 74}
+2026-11-17T15:07:04.546Z | INFO     | 10.215.66.176 | user_0424 | {"action": "login", "method": "token", "success": true, "duration_ms": 823}
+2026-11-17T15:36:07.612Z | INFO     | 172.16.169.35 | user_2026 | {"action": "login", "method": "password", "success": true, "duration_ms": 659}
+2026-11-17T15:42:11.855Z | WARNING  | 192.168.20.49 | user_7545 | {"action": "upload", "file": "factures_oct.pdf", "size_mb": 46.1, "warning": "file size close to limit (50 MB)"}
+2026-11-17T16:25:43.045Z | WARNING  | 192.168.15.51 | user_8831 | {"action": "upload", "file": "backup_db.sql", "size_mb": 47.5, "warning": "file size close to limit (50 MB)"}
+2026-11-17T16:50:46.385Z | WARNING  | 192.168.182.106 | user_2475 | {"action": "upload", "file": "bilan_2026.xlsx", "size_mb": 49.2, "warning": "file size close to limit (50 MB)"}
+2026-11-17T18:41:10.569Z | INFO     | 192.168.182.106 | user_2475 | {"action": "login", "method": "password", "success": true, "duration_ms": 869}
+2026-11-17T19:19:08.675Z | ERROR    | 10.228.208.100 | user_3651 | Database connection timeout after 30s while executing query on table 'products'
+2026-11-17T21:13:04.831Z | ERROR    | 172.16.92.3   | user_5675 | Database connection timeout after 30s while executing query on table 'sessions'
+2026-11-17T21:42:38.159Z | WARNING  | 172.16.169.35 | user_2026 | {"action": "upload", "file": "backup_db.sql", "size_mb": 49.2, "warning": "file size close to limit (50 MB)"}
+2026-11-17T22:33:26.306Z | INFO     | 172.16.169.35 | user_2026 | {"action": "login", "method": "otp", "success": false, "duration_ms": 833}
+2026-11-17T22:33:31.637Z | INFO     | 172.16.169.35 | user_2026 | {"action": "login", "method": "otp", "success": true, "duration_ms": 589}
+2026-11-17T22:46:41.552Z | INFO     | 10.82.75.216  | user_1769 | {"action": "login", "method": "password", "success": true, "duration_ms": 282}
+2026-11-18T00:39:58.758Z | INFO     | 192.168.151.33 | user_5959 | {"action": "login", "method": "token", "success": true, "duration_ms": 40}
+2026-11-18T02:20:42.953Z | INFO     | 172.16.92.3   | user_5675 | {"action": "login", "method": "password", "success": true, "duration_ms": 819}
+2026-11-18T03:39:43.294Z | WARNING  | 192.168.84.190 | user_8453 | {"action": "upload", "file": "backup_db.sql", "size_mb": 46.7, "warning": "file size close to limit (50 MB)"}
+2026-11-18T05:30:02.318Z | WARNING  | 10.23.91.127  | user_2197 | {"action": "upload", "file": "contrat_client.docx", "size_mb": 45.1, "warning": "file size close to limit (50 MB)"}
+2026-11-18T06:01:47.575Z | INFO     | 10.7.172.249  | user_1243 | {"action": "login", "method": "token", "success": true, "duration_ms": 826}
+2026-11-18T06:02:36.256Z | WARNING  | 10.199.144.60 | user_0074 | {"action": "upload", "file": "archive_logs.zip", "size_mb": 49.0, "warning": "file size close to limit (50 MB)"}
+2026-11-18T06:45:15.468Z | INFO     | 172.16.111.251 | user_8491 | {"action": "login", "method": "password", "success": true, "duration_ms": 391}
+2026-11-18T07:10:03.600Z | WARNING  | 172.16.169.35 | user_2026 | {"action": "upload", "file": "rapport_q3.pdf", "size_mb": 48.2, "warning": "file size close to limit (50 MB)"}
+2026-11-18T07:34:24.020Z | WARNING  | 10.142.96.248 | user_0646 | {"action": "upload", "file": "factures_oct.pdf", "size_mb": 45.4, "warning": "file size close to limit (50 MB)"}
+2026-11-18T08:07:08.574Z | WARNING  | 10.225.17.87  | user_7084 | {"action": "upload", "file": "contrat_client.docx", "size_mb": 47.9, "warning": "file size close to limit (50 MB)"}
+2026-11-18T08:47:53.413Z | INFO     | 192.168.100.9 | user_2832 | {"action": "login", "method": "password", "success": true, "duration_ms": 190}
+2026-11-18T09:38:10.434Z | INFO     | 192.168.123.16 | user_3739 | {"action": "login", "method": "otp", "success": false, "duration_ms": 355}
+2026-11-18T09:38:20.442Z | INFO     | 192.168.123.16 | user_3739 | {"action": "login", "method": "otp", "success": true, "duration_ms": 595}
+2026-11-18T11:05:47.372Z | WARNING  | 10.96.192.231 | user_1334 | {"action": "upload", "file": "export_ventes.csv", "size_mb": 46.0, "warning": "file size close to limit (50 MB)"}
+2026-11-18T11:45:58.870Z | ERROR    | 192.168.151.33 | user_5959 | Database connection timeout after 30s while executing query on table 'invoices'
+2026-11-18T12:37:28.487Z | INFO     | 192.168.182.106 | user_2475 | {"action": "login", "method": "password", "success": false, "duration_ms": 582}
+2026-11-18T12:37:38.788Z | INFO     | 192.168.182.106 | user_2475 | {"action": "login", "method": "password", "success": true, "duration_ms": 678}
+2026-11-18T12:56:12.023Z | WARNING  | 10.7.45.177   | user_0045 | {"action": "upload", "file": "factures_oct.pdf", "size_mb": 45.1, "warning": "file size close to limit (50 MB)"}
+2026-11-18T13:19:54.809Z | ERROR    | 172.16.101.60 | user_9291 | Database connection timeout after 30s while executing query on table 'orders'
+2026-11-18T14:26:30.385Z | INFO     | 203.0.113.148 | user_8491 | {"action": "login", "method": "password", "success": false, "duration_ms": 744}
+2026-11-18T14:26:30.866Z | INFO     | 203.0.113.148 | user_8491 | {"action": "login", "method": "password", "success": false, "duration_ms": 607}
+2026-11-18T14:26:32.919Z | INFO     | 203.0.113.148 | user_8491 | {"action": "login", "method": "password", "success": false, "duration_ms": 408}
+2026-11-18T14:26:34.801Z | INFO     | 203.0.113.148 | user_8491 | {"action": "login", "method": "password", "success": false, "duration_ms": 281}
+2026-11-18T14:26:37.224Z | INFO     | 203.0.113.148 | user_8491 | {"action": "login", "method": "password", "success": false, "duration_ms": 173}
+2026-11-18T14:26:38.017Z | INFO     | 203.0.113.148 | user_8491 | {"action": "login", "method": "password", "success": false, "duration_ms": 689}
+2026-11-18T14:26:38.755Z | INFO     | 203.0.113.148 | user_8491 | {"action": "login", "method": "password", "success": false, "duration_ms": 297}
+2026-11-18T14:26:39.842Z | INFO     | 203.0.113.148 | user_8491 | {"action": "login", "method": "password", "success": false, "duration_ms": 767}
+2026-11-18T14:26:41.387Z | INFO     | 203.0.113.148 | user_8491 | {"action": "login", "method": "password", "success": false, "duration_ms": 534}
+2026-11-18T14:26:42.686Z | CRITICAL | 203.0.113.148 | user_8491 | {"event": "intrusion_detected", "attempts": 9, "target": "/api/v1/keys", "action_taken": "ip_blocked", "service": "user-service"}
+2026-11-18T14:59:07.404Z | INFO     | 10.199.144.60 | user_0074 | {"action": "login", "method": "sso", "success": true, "duration_ms": 177}
+2026-11-18T16:07:46.021Z | WARNING  | 192.168.84.190 | user_8453 | {"action": "upload", "file": "backup_db.sql", "size_mb": 46.7, "warning": "file size close to limit (50 MB)"}
+2026-11-18T17:42:23.800Z | ERROR    | 10.225.17.87  | user_7084 | Database connection timeout after 30s while executing query on table 'invoices'
+2026-11-18T18:31:10.433Z | ERROR    | 172.16.40.88  | user_2144 | Database connection timeout after 30s while executing query on table 'sessions'
+2026-11-18T19:12:17.559Z | INFO     | 172.16.61.202 | user_1344 | {"action": "login", "method": "otp", "success": true, "duration_ms": 571}
+2026-11-18T20:20:31.287Z | CRITICAL | 203.0.113.49  | user_8407 | {"event": "intrusion_detected", "attempts": 252, "target": "/api/v1/keys", "action_taken": "ip_blocked", "service": "user-service"}
+2026-11-18T21:21:35.977Z | WARNING  | 192.168.15.51 | user_8831 | {"action": "upload", "file": "bilan_2026.xlsx", "size_mb": 48.2, "warning": "file size close to limit (50 MB)"}
+2026-11-18T22:28:36.203Z | WARNING  | 192.168.194.79 | user_8407 | {"action": "upload", "file": "backup_db.sql", "size_mb": 49.8, "warning": "file size close to limit (50 MB)"}
+2026-11-18T23:22:50.100Z | INFO     | 10.220.153.124 | user_3333 | {"action": "login", "method": "token", "success": false, "duration_ms": 690}
+2026-11-18T23:22:53.306Z | INFO     | 10.220.153.124 | user_3333 | {"action": "login", "method": "token", "success": true, "duration_ms": 487}
+2026-11-19T01:19:34.683Z | INFO     | 192.168.108.217 | user_7211 | {"action": "login", "method": "token", "success": true, "duration_ms": 168}
+2026-11-19T01:26:53.857Z | INFO     | 172.16.169.35 | user_2026 | {"action": "login", "method": "password", "success": false, "duration_ms": 847}
+2026-11-19T01:26:58.707Z | INFO     | 172.16.169.35 | user_2026 | {"action": "login", "method": "password", "success": false, "duration_ms": 99}
+2026-11-19T01:27:06.169Z | INFO     | 172.16.169.35 | user_2026 | {"action": "login", "method": "password", "success": true, "duration_ms": 705}
+2026-11-19T02:53:02.710Z | INFO     | 192.168.150.225 | user_1966 | {"action": "login", "method": "password", "success": true, "duration_ms": 821}
+2026-11-19T04:45:11.506Z | INFO     | 172.16.189.141 | user_9523 | {"action": "login", "method": "sso", "success": true, "duration_ms": 216}
+2026-11-19T05:10:40.274Z | INFO     | 10.228.208.100 | user_3651 | {"action": "login", "method": "otp", "success": true, "duration_ms": 371}
+2026-11-19T05:26:57.132Z | CRITICAL | 203.0.113.151 | user_1243 | {"event": "intrusion_detected", "attempts": 225, "target": "/internal/debug", "action_taken": "session_terminated", "service": "auth-gateway"}
+2026-11-19T07:38:01.333Z | INFO     | 192.168.84.190 | user_8453 | {"action": "login", "method": "token", "success": true, "duration_ms": 138}
+2026-11-19T09:44:40.167Z | INFO     | 172.16.111.251 | user_8491 | {"action": "login", "method": "otp", "success": true, "duration_ms": 826}
+2026-11-19T11:30:23.636Z | INFO     | 10.199.144.60 | user_0074 | {"action": "login", "method": "password", "success": true, "duration_ms": 662}
+2026-11-19T11:42:34.842Z | WARNING  | 172.16.169.35 | user_2026 | {"action": "upload", "file": "export_ventes.csv", "size_mb": 46.3, "warning": "file size close to limit (50 MB)"}
+2026-11-19T12:53:42.976Z | INFO     | 172.16.61.202 | user_1344 | {"action": "login", "method": "sso", "success": true, "duration_ms": 801}
+2026-11-19T14:14:05.393Z | INFO     | 10.96.192.231 | user_1334 | {"action": "login", "method": "token", "success": true, "duration_ms": 562}
+2026-11-19T14:59:06.516Z | INFO     | 10.116.109.12 | user_5489 | {"action": "login", "method": "token", "success": false, "duration_ms": 327}
+2026-11-19T14:59:17.246Z | INFO     | 10.116.109.12 | user_5489 | {"action": "login", "method": "token", "success": true, "duration_ms": 861}
+2026-11-19T16:17:27.716Z | INFO     | 172.16.61.202 | user_1344 | {"action": "login", "method": "token", "success": true, "duration_ms": 887}
+2026-11-19T16:29:53.004Z | INFO     | 10.228.208.100 | user_3651 | {"action": "login", "method": "token", "success": true, "duration_ms": 564}
+2026-11-19T17:01:42.892Z | INFO     | 192.168.151.33 | user_5959 | {"action": "login", "method": "otp", "success": true, "duration_ms": 125}
+2026-11-19T19:13:32.399Z | INFO     | 10.82.75.216  | user_1769 | {"action": "login", "method": "sso", "success": true, "duration_ms": 395}
+2026-11-19T20:00:40.280Z | WARNING  | 192.168.84.190 | user_8453 | {"action": "upload", "file": "factures_oct.pdf", "size_mb": 45.8, "warning": "file size close to limit (50 MB)"}
+2026-11-19T20:54:03.191Z | INFO     | 10.215.66.176 | user_0424 | {"action": "login", "method": "otp", "success": true, "duration_ms": 54}
+2026-11-19T22:21:43.087Z | INFO     | 10.199.144.60 | user_0074 | {"action": "login", "method": "password", "success": true, "duration_ms": 63}
+2026-11-19T22:58:08.981Z | INFO     | 172.16.61.202 | user_1344 | {"action": "login", "method": "sso", "success": false, "duration_ms": 426}
+2026-11-19T22:58:14.127Z | INFO     | 172.16.61.202 | user_1344 | {"action": "login", "method": "sso", "success": true, "duration_ms": 509}
+2026-11-20T00:41:47.624Z | INFO     | 172.16.236.196 | user_1207 | {"action": "login", "method": "password", "success": true, "duration_ms": 835}
+2026-11-20T01:48:24.134Z | ERROR    | 203.0.113.127 | user_0646 | Database connection timeout after 30s while executing query on table 'orders'
+2026-11-20T03:49:36.409Z | ERROR    | 10.199.144.60 | user_0074 | Database connection timeout after 30s while executing query on table 'payments'
+2026-11-20T04:21:33.716Z | INFO     | 192.168.15.51 | user_8831 | {"action": "login", "method": "password", "success": true, "duration_ms": 368}
+2026-11-20T05:33:01.541Z | INFO     | 10.7.172.249  | user_1243 | {"action": "login", "method": "token", "success": true, "duration_ms": 868}
+2026-11-20T07:45:41.654Z | INFO     | 10.7.45.177   | user_0045 | {"action": "login", "method": "token", "success": true, "duration_ms": 199}
+2026-11-20T09:49:54.055Z | INFO     | 172.16.101.60 | user_9291 | {"action": "login", "method": "otp", "success": true, "duration_ms": 859}
+2026-11-20T10:40:48.143Z | INFO     | 10.81.151.246 | user_1859 | {"action": "login", "method": "otp", "success": true, "duration_ms": 554}
+2026-11-20T10:42:56.951Z | INFO     | 10.215.66.176 | user_0424 | {"action": "login", "method": "password", "success": true, "duration_ms": 23}
+2026-11-20T11:22:51.561Z | ERROR    | 203.0.113.39  | user_0045 | Database connection timeout after 30s while executing query on table 'sessions'
+2026-11-20T13:06:02.462Z | WARNING  | 172.16.85.165 | user_5402 | {"action": "upload", "file": "rapport_q3.pdf", "size_mb": 47.1, "warning": "file size close to limit (50 MB)"}
+2026-11-20T13:07:52.055Z | WARNING  | 10.116.109.12 | user_5489 | {"action": "upload", "file": "export_ventes.csv", "size_mb": 47.9, "warning": "file size close to limit (50 MB)"}
+2026-11-20T14:14:59.515Z | INFO     | 192.168.151.33 | user_5959 | {"action": "login", "method": "sso", "success": true, "duration_ms": 419}
+2026-11-20T14:39:56.396Z | INFO     | 172.16.236.196 | user_1207 | {"action": "login", "method": "password", "success": false, "duration_ms": 358}
+2026-11-20T14:39:59.740Z | INFO     | 172.16.236.196 | user_1207 | {"action": "login", "method": "password", "success": false, "duration_ms": 811}
+2026-11-20T14:40:05.402Z | INFO     | 172.16.236.196 | user_1207 | {"action": "login", "method": "password", "success": true, "duration_ms": 321}
+2026-11-20T16:50:51.969Z | INFO     | 10.45.154.184 | user_4100 | {"action": "login", "method": "sso", "success": true, "duration_ms": 616}
+2026-11-20T17:15:54.563Z | WARNING  | 10.81.151.246 | user_1859 | {"action": "upload", "file": "contrat_client.docx", "size_mb": 49.8, "warning": "file size close to limit (50 MB)"}
+2026-11-20T18:00:09.154Z | ERROR    | 172.16.40.88  | user_2144 | Database connection timeout after 30s while executing query on table 'sessions'
+2026-11-20T19:07:48.616Z | INFO     | 192.168.100.9 | user_2832 | {"action": "login", "method": "otp", "success": false, "duration_ms": 137}
+2026-11-20T19:07:59.346Z | INFO     | 192.168.100.9 | user_2832 | {"action": "login", "method": "otp", "success": true, "duration_ms": 315}
+2026-11-20T20:25:42.721Z | INFO     | 10.220.153.124 | user_3333 | {"action": "login", "method": "password", "success": true, "duration_ms": 570}
+2026-11-20T21:51:17.991Z | INFO     | 172.16.85.165 | user_5402 | {"action": "login", "method": "token", "success": false, "duration_ms": 134}
+2026-11-20T21:51:32.824Z | INFO     | 172.16.85.165 | user_5402 | {"action": "login", "method": "token", "success": true, "duration_ms": 308}
+2026-11-20T23:01:02.850Z | INFO     | 192.168.150.225 | user_1966 | {"action": "login", "method": "otp", "success": false, "duration_ms": 732}
+2026-11-20T23:01:07.674Z | INFO     | 192.168.150.225 | user_1966 | {"action": "login", "method": "otp", "success": true, "duration_ms": 449}
+2026-11-21T00:01:27.407Z | WARNING  | 172.16.101.60 | user_9291 | {"action": "upload", "file": "archive_logs.zip", "size_mb": 47.1, "warning": "file size close to limit (50 MB)"}
+2026-11-21T01:57:17.105Z | WARNING  | 192.168.255.143 | user_0982 | {"action": "upload", "file": "contrat_client.docx", "size_mb": 48.5, "warning": "file size close to limit (50 MB)"}
+2026-11-21T03:42:59.398Z | INFO     | 192.168.108.217 | user_7211 | {"action": "login", "method": "password", "success": false, "duration_ms": 683}
+2026-11-21T03:43:04.529Z | INFO     | 192.168.108.217 | user_7211 | {"action": "login", "method": "password", "success": false, "duration_ms": 494}
+2026-11-21T03:43:12.266Z | INFO     | 192.168.108.217 | user_7211 | {"action": "login", "method": "password", "success": false, "duration_ms": 842}
+2026-11-21T03:43:17.667Z | INFO     | 192.168.108.217 | user_7211 | {"action": "login", "method": "password", "success": true, "duration_ms": 118}
+2026-11-21T04:44:09.623Z | WARNING  | 192.168.87.248 | user_6675 | {"action": "upload", "file": "rapport_q3.pdf", "size_mb": 45.9, "warning": "file size close to limit (50 MB)"}
+2026-11-21T05:02:41.473Z | INFO     | 10.29.4.57    | user_2780 | {"action": "login", "method": "password", "success": true, "duration_ms": 259}
+2026-11-21T05:58:31.588Z | INFO     | 10.225.17.87  | user_7084 | {"action": "login", "method": "token", "success": true, "duration_ms": 633}
+2026-11-21T06:57:41.309Z | INFO     | 172.16.92.3   | user_5675 | {"action": "login", "method": "sso", "success": true, "duration_ms": 301}
+2026-11-21T07:25:15.793Z | INFO     | 10.81.151.246 | user_1859 | {"action": "login", "method": "sso", "success": true, "duration_ms": 709}
+2026-11-21T08:45:44.838Z | INFO     | 10.7.45.177   | user_0045 | {"action": "login", "method": "password", "success": true, "duration_ms": 686}
+2026-11-21T09:37:05.383Z | WARNING  | 192.168.15.51 | user_8831 | {"action": "upload", "file": "presentation.pptx", "size_mb": 47.8, "warning": "file size close to limit (50 MB)"}
+2026-11-21T11:21:44.120Z | INFO     | 10.199.144.60 | user_0074 | {"action": "login", "method": "password", "success": false, "duration_ms": 30}
+2026-11-21T11:21:47.380Z | INFO     | 10.199.144.60 | user_0074 | {"action": "login", "method": "password", "success": true, "duration_ms": 315}
+2026-11-21T13:26:20.190Z | INFO     | 192.168.249.54 | user_3675 | {"action": "login", "method": "token", "success": true, "duration_ms": 350}
+2026-11-21T15:11:39.159Z | ERROR    | 192.168.87.248 | user_6675 | Database connection timeout after 30s while executing query on table 'payments'
+2026-11-21T17:19:49.066Z | INFO     | 203.0.113.39  | user_6675 | {"action": "login", "method": "password", "success": false, "duration_ms": 790}
+2026-11-21T17:19:50.934Z | INFO     | 203.0.113.39  | user_6675 | {"action": "login", "method": "password", "success": false, "duration_ms": 846}
+2026-11-21T17:19:52.847Z | INFO     | 203.0.113.39  | user_6675 | {"action": "login", "method": "password", "success": false, "duration_ms": 323}
+2026-11-21T17:19:54.204Z | INFO     | 203.0.113.39  | user_6675 | {"action": "login", "method": "password", "success": false, "duration_ms": 885}
+2026-11-21T17:19:54.880Z | INFO     | 203.0.113.39  | user_6675 | {"action": "login", "method": "password", "success": false, "duration_ms": 199}
+2026-11-21T17:19:55.791Z | INFO     | 203.0.113.39  | user_6675 | {"action": "login", "method": "password", "success": false, "duration_ms": 37}
+2026-11-21T17:19:57.635Z | INFO     | 203.0.113.39  | user_6675 | {"action": "login", "method": "password", "success": true, "duration_ms": 550}
+2026-11-21T17:26:39.407Z | INFO     | 203.0.113.49  | user_7211 | {"action": "login", "method": "password", "success": false, "duration_ms": 506}
+2026-11-21T17:26:41.886Z | INFO     | 203.0.113.49  | user_7211 | {"action": "login", "method": "password", "success": false, "duration_ms": 487}
+2026-11-21T17:26:44.198Z | INFO     | 203.0.113.49  | user_7211 | {"action": "login", "method": "password", "success": false, "duration_ms": 597}
+2026-11-21T17:26:44.459Z | INFO     | 203.0.113.49  | user_7211 | {"action": "login", "method": "password", "success": false, "duration_ms": 214}
+2026-11-21T17:26:46.658Z | INFO     | 203.0.113.49  | user_7211 | {"action": "login", "method": "password", "success": false, "duration_ms": 576}
+2026-11-21T17:26:48.204Z | INFO     | 203.0.113.49  | user_7211 | {"action": "login", "method": "password", "success": false, "duration_ms": 490}
+2026-11-21T17:26:49.756Z | INFO     | 203.0.113.49  | user_7211 | {"action": "login", "method": "password", "success": false, "duration_ms": 894}
+2026-11-21T17:26:50.853Z | INFO     | 203.0.113.49  | user_7211 | {"action": "login", "method": "password", "success": false, "duration_ms": 235}
+2026-11-21T17:26:51.622Z | INFO     | 203.0.113.49  | user_7211 | {"action": "login", "method": "password", "success": false, "duration_ms": 667}
+2026-11-21T17:26:53.265Z | INFO     | 203.0.113.49  | user_7211 | {"action": "login", "method": "password", "success": false, "duration_ms": 234}
+2026-11-21T17:26:53.369Z | CRITICAL | 203.0.113.49  | user_7211 | {"event": "intrusion_detected", "attempts": 10, "target": "/admin/backup", "action_taken": "ip_blocked", "service": "api-gateway"}
+2026-11-21T19:35:28.910Z | WARNING  | 172.16.92.3   | user_5675 | {"action": "upload", "file": "archive_logs.zip", "size_mb": 48.5, "warning": "file size close to limit (50 MB)"}
+2026-11-21T21:29:14.389Z | INFO     | 192.168.100.9 | user_2832 | {"action": "login", "method": "token", "success": true, "duration_ms": 636}
+2026-11-21T22:24:55.666Z | ERROR    | 192.168.249.54 | user_3675 | Database connection timeout after 30s while executing query on table 'payments'
+2026-11-21T23:00:14.710Z | INFO     | 192.168.182.106 | user_2475 | {"action": "login", "method": "password", "success": true, "duration_ms": 210}
+2026-11-22T00:38:27.854Z | WARNING  | 172.16.189.141 | user_9523 | {"action": "upload", "file": "bilan_2026.xlsx", "size_mb": 45.2, "warning": "file size close to limit (50 MB)"}
+2026-11-22T02:55:56.123Z | INFO     | 10.96.192.231 | user_1334 | {"action": "login", "method": "sso", "success": true, "duration_ms": 845}
+2026-11-22T04:33:19.037Z | INFO     | 192.168.84.190 | user_8453 | {"action": "login", "method": "password", "success": true, "duration_ms": 420}
+2026-11-22T06:02:01.346Z | INFO     | 172.16.85.165 | user_5402 | {"action": "login", "method": "otp", "success": true, "duration_ms": 428}
+2026-11-22T08:08:54.812Z | ERROR    | 192.168.150.225 | user_1966 | Database connection timeout after 30s while executing query on table 'sessions'
+2026-11-22T10:02:20.279Z | WARNING  | 10.116.109.12 | user_5489 | {"action": "upload", "file": "archive_logs.zip", "size_mb": 48.4, "warning": "file size close to limit (50 MB)"}
+2026-11-22T11:10:29.330Z | INFO     | 192.168.100.9 | user_2832 | {"action": "login", "method": "otp", "success": true, "duration_ms": 261}
+2026-11-22T11:53:14.974Z | WARNING  | 192.168.150.225 | user_1966 | {"action": "upload", "file": "presentation.pptx", "size_mb": 46.7, "warning": "file size close to limit (50 MB)"}
+2026-11-22T13:35:17.616Z | INFO     | 10.7.172.249  | user_1243 | {"action": "login", "method": "otp", "success": true, "duration_ms": 53}
+2026-11-22T15:22:55.144Z | INFO     | 10.96.192.231 | user_1334 | {"action": "login", "method": "password", "success": true, "duration_ms": 780}
+2026-11-22T15:30:59.586Z | INFO     | 10.29.4.57    | user_2780 | {"action": "login", "method": "sso", "success": true, "duration_ms": 879}
+2026-11-22T17:20:18.291Z | INFO     | 172.16.213.108 | user_9883 | {"action": "login", "method": "sso", "success": true, "duration_ms": 236}
+2026-11-22T19:42:09.709Z | WARNING  | 192.168.87.248 | user_6675 | {"action": "upload", "file": "rapport_q3.pdf", "size_mb": 47.4, "warning": "file size close to limit (50 MB)"}
+2026-11-22T20:15:09.911Z | INFO     | 10.116.109.12 | user_5489 | {"action": "login", "method": "otp", "success": true, "duration_ms": 57}
+2026-11-22T22:26:04.676Z | WARNING  | 192.168.123.16 | user_3739 | {"action": "upload", "file": "bilan_2026.xlsx", "size_mb": 47.2, "warning": "file size close to limit (50 MB)"}
+2026-11-23T00:28:23.203Z | INFO     | 10.220.153.124 | user_3333 | {"action": "login", "method": "token", "success": true, "duration_ms": 455}
+2026-11-23T01:04:07.222Z | INFO     | 10.7.172.249  | user_1243 | {"action": "login", "method": "password", "success": true, "duration_ms": 77}
+2026-11-23T01:43:08.587Z | ERROR    | 172.16.92.3   | user_5675 | Database connection timeout after 30s while executing query on table 'payments'
+2026-11-23T04:03:24.340Z | ERROR    | 172.16.61.202 | user_1344 | Database connection timeout after 30s while executing query on table 'payments'
+2026-11-23T05:38:39.102Z | INFO     | 10.7.172.249  | user_1243 | {"action": "login", "method": "token", "success": true, "duration_ms": 883}
+2026-11-23T07:30:55.149Z | CRITICAL | 203.0.113.127 | user_5489 | {"event": "intrusion_detected", "attempts": 360, "target": "/internal/debug", "action_taken": "ip_blocked", "service": "api-gateway"}
+2026-11-23T08:38:06.355Z | ERROR    | 172.16.236.196 | user_1207 | Database connection timeout after 30s while executing query on table 'users'
+2026-11-23T10:34:28.065Z | INFO     | 172.16.169.35 | user_2026 | {"action": "login", "method": "otp", "success": true, "duration_ms": 873}
+2026-11-23T11:36:06.430Z | ERROR    | 10.228.208.100 | user_3651 | Database connection timeout after 30s while executing query on table 'products'
+2026-11-23T12:59:48.757Z | INFO     | 192.168.255.143 | user_0982 | {"action": "login", "method": "password", "success": false, "duration_ms": 365}
+2026-11-23T12:59:53.320Z | INFO     | 192.168.255.143 | user_0982 | {"action": "login", "method": "password", "success": false, "duration_ms": 234}
+2026-11-23T13:00:00.611Z | INFO     | 192.168.255.143 | user_0982 | {"action": "login", "method": "password", "success": false, "duration_ms": 198}
+2026-11-23T13:00:07.270Z | INFO     | 192.168.255.143 | user_0982 | {"action": "login", "method": "password", "success": false, "duration_ms": 398}
+2026-11-23T13:00:11.242Z | INFO     | 192.168.255.143 | user_0982 | {"action": "login", "method": "password", "success": true, "duration_ms": 270}
+2026-11-23T13:06:30.218Z | INFO     | 192.168.194.79 | user_8407 | {"action": "login", "method": "sso", "success": true, "duration_ms": 315}
+2026-11-23T13:50:42.689Z | ERROR    | 203.0.113.39  | user_3739 | Database connection timeout after 30s while executing query on table 'orders'
+2026-11-23T14:25:15.602Z | INFO     | 172.16.15.142 | user_0232 | {"action": "login", "method": "password", "success": true, "duration_ms": 100}
+2026-11-23T14:28:52.322Z | WARNING  | 192.168.255.143 | user_0982 | {"action": "upload", "file": "bilan_2026.xlsx", "size_mb": 46.6, "warning": "file size close to limit (50 MB)"}
+2026-11-23T16:00:06.767Z | WARNING  | 172.16.111.251 | user_8491 | {"action": "upload", "file": "export_ventes.csv", "size_mb": 47.5, "warning": "file size close to limit (50 MB)"}
+2026-11-23T18:09:37.508Z | INFO     | 192.168.87.248 | user_6675 | {"action": "login", "method": "token", "success": true, "duration_ms": 134}
+2026-11-23T18:39:47.394Z | INFO     | 10.96.192.231 | user_1334 | {"action": "login", "method": "sso", "success": false, "duration_ms": 60}
+2026-11-23T18:39:50.035Z | INFO     | 10.96.192.231 | user_1334 | {"action": "login", "method": "sso", "success": true, "duration_ms": 342}
+2026-11-23T19:46:52.964Z | INFO     | 172.16.236.196 | user_1207 | {"action": "login", "method": "password", "success": false, "duration_ms": 226}
+2026-11-23T19:46:59.311Z | INFO     | 172.16.236.196 | user_1207 | {"action": "login", "method": "password", "success": false, "duration_ms": 715}
+2026-11-23T19:47:04.189Z | INFO     | 172.16.236.196 | user_1207 | {"action": "login", "method": "password", "success": false, "duration_ms": 264}
+2026-11-23T19:47:11.796Z | INFO     | 172.16.236.196 | user_1207 | {"action": "login", "method": "password", "success": false, "duration_ms": 608}
+2026-11-23T19:47:14.668Z | INFO     | 172.16.236.196 | user_1207 | {"action": "login", "method": "password", "success": true, "duration_ms": 480}
+2026-11-23T19:48:16.150Z | INFO     | 172.16.101.60 | user_9291 | {"action": "login", "method": "token", "success": true, "duration_ms": 215}
+2026-11-23T21:19:17.932Z | WARNING  | 172.16.213.108 | user_9883 | {"action": "upload", "file": "bilan_2026.xlsx", "size_mb": 46.9, "warning": "file size close to limit (50 MB)"}
+2026-11-23T22:50:54.076Z | INFO     | 10.142.96.248 | user_0646 | {"action": "login", "method": "token", "success": true, "duration_ms": 664}
+2026-11-23T23:28:43.214Z | INFO     | 10.7.172.249  | user_1243 | {"action": "login", "method": "password", "success": true, "duration_ms": 275}
+2026-11-24T01:28:14.575Z | ERROR    | 172.16.111.251 | user_8491 | Database connection timeout after 30s while executing query on table 'payments'
+2026-11-24T01:49:09.515Z | INFO     | 192.168.194.79 | user_8407 | {"action": "login", "method": "token", "success": true, "duration_ms": 837}
+2026-11-24T03:55:06.069Z | INFO     | 10.96.192.231 | user_1334 | {"action": "login", "method": "otp", "success": true, "duration_ms": 579}
+2026-11-24T05:48:03.600Z | INFO     | 10.199.144.60 | user_0074 | {"action": "login", "method": "otp", "success": true, "duration_ms": 877}
+2026-11-24T06:36:19.429Z | WARNING  | 172.16.101.60 | user_9291 | {"action": "upload", "file": "contrat_client.docx", "size_mb": 48.8, "warning": "file size close to limit (50 MB)"}
+2026-11-24T07:35:06.655Z | INFO     | 10.142.96.248 | user_0646 | {"action": "login", "method": "password", "success": true, "duration_ms": 655}
+2026-11-24T08:56:11.209Z | ERROR    | 10.29.4.57    | user_2780 | Database connection timeout after 30s while executing query on table 'orders'
+2026-11-24T11:03:29.265Z | ERROR    | 10.215.66.176 | user_0424 | Database connection timeout after 30s while executing query on table 'users'
+2026-11-24T12:09:40.484Z | ERROR    | 203.0.113.127 | user_5959 | Database connection timeout after 30s while executing query on table 'sessions'
+2026-11-24T12:18:32.645Z | INFO     | 192.168.249.54 | user_3675 | {"action": "login", "method": "password", "success": false, "duration_ms": 837}
+2026-11-24T12:18:35.639Z | INFO     | 192.168.249.54 | user_3675 | {"action": "login", "method": "password", "success": false, "duration_ms": 848}
+2026-11-24T12:18:37.745Z | INFO     | 192.168.249.54 | user_3675 | {"action": "login", "method": "password", "success": false, "duration_ms": 252}
+2026-11-24T12:18:42.745Z | INFO     | 192.168.249.54 | user_3675 | {"action": "login", "method": "password", "success": false, "duration_ms": 717}
+2026-11-24T12:18:48.407Z | INFO     | 192.168.249.54 | user_3675 | {"action": "login", "method": "password", "success": true, "duration_ms": 564}
+2026-11-24T12:23:13.799Z | ERROR    | 192.168.249.54 | user_3675 | Database connection timeout after 30s while executing query on table 'products'
+2026-11-24T14:44:30.349Z | INFO     | 10.81.151.246 | user_1859 | {"action": "login", "method": "otp", "success": true, "duration_ms": 69}
+2026-11-24T16:39:50.025Z | INFO     | 10.225.17.87  | user_7084 | {"action": "login", "method": "password", "success": true, "duration_ms": 56}
+2026-11-24T18:20:15.545Z | INFO     | 172.16.101.60 | user_9291 | {"action": "login", "method": "token", "success": true, "duration_ms": 731}
+2026-11-24T19:54:42.667Z | INFO     | 192.168.15.51 | user_8831 | {"action": "login", "method": "sso", "success": true, "duration_ms": 741}
+2026-11-24T21:49:14.765Z | INFO     | 10.220.153.124 | user_3333 | {"action": "login", "method": "token", "success": true, "duration_ms": 755}
+2026-11-25T00:26:38.273Z | INFO     | 192.168.182.106 | user_2475 | {"action": "login", "method": "password", "success": false, "duration_ms": 722}
+2026-11-25T00:26:46.202Z | INFO     | 192.168.182.106 | user_2475 | {"action": "login", "method": "password", "success": false, "duration_ms": 301}
+2026-11-25T00:26:48.704Z | INFO     | 192.168.182.106 | user_2475 | {"action": "login", "method": "password", "success": true, "duration_ms": 855}
+2026-11-25T00:37:27.971Z | INFO     | 172.16.92.3   | user_5675 | {"action": "login", "method": "password", "success": false, "duration_ms": 569}
+2026-11-25T00:37:35.000Z | INFO     | 172.16.92.3   | user_5675 | {"action": "login", "method": "password", "success": true, "duration_ms": 271}
+2026-11-25T01:42:27.782Z | WARNING  | 192.168.108.217 | user_7211 | {"action": "upload", "file": "backup_db.sql", "size_mb": 49.1, "warning": "file size close to limit (50 MB)"}
+2026-11-25T02:10:31.571Z | ERROR    | 10.29.4.57    | user_2780 | Database connection timeout after 30s while executing query on table 'products'
+2026-11-25T03:57:14.686Z | ERROR    | 10.7.45.177   | user_0045 | Database connection timeout after 30s while executing query on table 'payments'
+2026-11-25T04:37:42.833Z | WARNING  | 192.168.87.248 | user_6675 | {"action": "upload", "file": "bilan_2026.xlsx", "size_mb": 48.6, "warning": "file size close to limit (50 MB)"}
+2026-11-25T05:18:18.902Z | ERROR    | 203.0.113.49  | user_1859 | Database connection timeout after 30s while executing query on table 'products'
+2026-11-25T06:20:39.931Z | INFO     | 172.16.169.35 | user_2026 | {"action": "login", "method": "token", "success": true, "duration_ms": 605}
+2026-11-25T08:08:30.189Z | INFO     | 10.199.144.60 | user_0074 | {"action": "login", "method": "password", "success": true, "duration_ms": 226}
+2026-11-25T10:50:01.899Z | INFO     | 172.16.15.142 | user_0232 | {"action": "login", "method": "token", "success": true, "duration_ms": 855}
+2026-11-25T11:41:27.806Z | INFO     | 10.215.66.176 | user_0424 | {"action": "login", "method": "sso", "success": true, "duration_ms": 880}
+2026-11-25T12:11:49.400Z | INFO     | 172.16.40.88  | user_2144 | {"action": "login", "method": "sso", "success": true, "duration_ms": 136}
+2026-11-25T12:57:00.683Z | INFO     | 192.168.108.217 | user_7211 | {"action": "login", "method": "otp", "success": true, "duration_ms": 69}
+2026-11-25T13:57:42.825Z | WARNING  | 172.16.108.24 | user_2447 | {"action": "upload", "file": "factures_oct.pdf", "size_mb": 46.8, "warning": "file size close to limit (50 MB)"}
+2026-11-25T15:11:17.236Z | INFO     | 192.168.100.9 | user_2832 | {"action": "login", "method": "otp", "success": true, "duration_ms": 866}
+2026-11-25T16:57:34.804Z | INFO     | 10.23.91.127  | user_2197 | {"action": "login", "method": "password", "success": true, "duration_ms": 338}
+2026-11-25T17:56:01.865Z | INFO     | 192.168.182.106 | user_2475 | {"action": "login", "method": "otp", "success": true, "duration_ms": 354}
+2026-11-25T19:53:35.376Z | INFO     | 10.29.4.57    | user_2780 | {"action": "login", "method": "otp", "success": true, "duration_ms": 787}
+2026-11-25T22:11:01.764Z | INFO     | 10.23.91.127  | user_2197 | {"action": "login", "method": "sso", "success": true, "duration_ms": 626}
+2026-11-26T00:48:33.315Z | ERROR    | 172.16.61.202 | user_1344 | Database connection timeout after 30s while executing query on table 'orders'
+2026-11-26T01:21:40.237Z | WARNING  | 172.16.108.24 | user_2447 | {"action": "upload", "file": "archive_logs.zip", "size_mb": 49.3, "warning": "file size close to limit (50 MB)"}
+2026-11-26T03:16:41.291Z | ERROR    | 172.16.40.88  | user_2144 | Database connection timeout after 30s while executing query on table 'sessions'
+2026-11-26T04:22:33.032Z | INFO     | 192.168.84.190 | user_8453 | {"action": "login", "method": "sso", "success": true, "duration_ms": 524}
+2026-11-26T06:41:07.058Z | WARNING  | 192.168.123.16 | user_3739 | {"action": "upload", "file": "rapport_q3.pdf", "size_mb": 49.6, "warning": "file size close to limit (50 MB)"}
+2026-11-26T08:54:25.397Z | WARNING  | 172.16.108.24 | user_2447 | {"action": "upload", "file": "contrat_client.docx", "size_mb": 48.4, "warning": "file size close to limit (50 MB)"}
+2026-11-26T09:58:32.934Z | ERROR    | 203.0.113.151 | user_2197 | Database connection timeout after 30s while executing query on table 'payments'
+2026-11-26T11:41:39.634Z | INFO     | 192.168.15.51 | user_8831 | {"action": "login", "method": "otp", "success": true, "duration_ms": 609}
+2026-11-26T14:14:24.450Z | INFO     | 203.0.113.226 | user_0982 | {"action": "login", "method": "password", "success": false, "duration_ms": 615}
+2026-11-26T14:14:25.489Z | INFO     | 203.0.113.226 | user_0982 | {"action": "login", "method": "password", "success": false, "duration_ms": 98}
+2026-11-26T14:14:26.714Z | INFO     | 203.0.113.226 | user_0982 | {"action": "login", "method": "password", "success": false, "duration_ms": 38}
+2026-11-26T14:14:28.481Z | INFO     | 203.0.113.226 | user_0982 | {"action": "login", "method": "password", "success": false, "duration_ms": 583}
+2026-11-26T14:14:29.993Z | INFO     | 203.0.113.226 | user_0982 | {"action": "login", "method": "password", "success": false, "duration_ms": 83}
+2026-11-26T14:14:31.462Z | INFO     | 203.0.113.226 | user_0982 | {"action": "login", "method": "password", "success": false, "duration_ms": 722}
+2026-11-26T14:14:33.243Z | INFO     | 203.0.113.226 | user_0982 | {"action": "login", "method": "password", "success": true, "duration_ms": 774}
+2026-11-26T14:14:34.383Z | CRITICAL | 203.0.113.226 | user_0982 | {"event": "intrusion_detected", "attempts": 6, "target": "/admin/config", "action_taken": "ip_blocked", "service": "user-service"}
+2026-11-26T14:51:52.296Z | CRITICAL | 203.0.113.226 | user_1769 | {"event": "intrusion_detected", "attempts": 59, "target": "/api/v1/keys", "action_taken": "ip_blocked", "service": "payment-service"}
+2026-11-26T16:51:56.841Z | INFO     | 192.168.151.33 | user_5959 | {"action": "login", "method": "sso", "success": true, "duration_ms": 138}
+2026-11-26T18:09:14.155Z | INFO     | 10.29.4.57    | user_2780 | {"action": "login", "method": "sso", "success": false, "duration_ms": 499}
+2026-11-26T18:09:26.863Z | INFO     | 10.29.4.57    | user_2780 | {"action": "login", "method": "sso", "success": true, "duration_ms": 445}
+2026-11-26T19:52:01.858Z | INFO     | 192.168.150.225 | user_1966 | {"action": "login", "method": "token", "success": true, "duration_ms": 540}
+2026-11-26T22:02:15.562Z | INFO     | 10.23.91.127  | user_2197 | {"action": "login", "method": "token", "success": true, "duration_ms": 900}
+2026-11-27T00:51:13.142Z | WARNING  | 172.16.108.24 | user_2447 | {"action": "upload", "file": "bilan_2026.xlsx", "size_mb": 47.1, "warning": "file size close to limit (50 MB)"}
+2026-11-27T01:51:09.952Z | ERROR    | 172.16.108.24 | user_2447 | Database connection timeout after 30s while executing query on table 'orders'
+2026-11-27T04:25:55.907Z | INFO     | 192.168.151.33 | user_5959 | {"action": "login", "method": "token", "success": true, "duration_ms": 171}
+2026-11-27T06:45:50.390Z | INFO     | 10.82.75.216  | user_1769 | {"action": "login", "method": "token", "success": true, "duration_ms": 391}
+2026-11-27T07:19:24.856Z | ERROR    | 10.225.17.87  | user_7084 | Database connection timeout after 30s while executing query on table 'payments'
+2026-11-27T09:38:02.512Z | INFO     | 10.45.154.184 | user_4100 | {"action": "login", "method": "sso", "success": true, "duration_ms": 607}
+2026-11-27T11:58:19.790Z | WARNING  | 192.168.15.51 | user_8831 | {"action": "upload", "file": "export_ventes.csv", "size_mb": 49.6, "warning": "file size close to limit (50 MB)"}
+2026-11-27T12:51:29.941Z | INFO     | 192.168.87.248 | user_6675 | {"action": "login", "method": "sso", "success": true, "duration_ms": 365}
+2026-11-27T15:00:02.272Z | INFO     | 172.16.92.3   | user_5675 | {"action": "login", "method": "password", "success": true, "duration_ms": 198}
+2026-11-27T15:43:28.645Z | INFO     | 10.228.208.100 | user_3651 | {"action": "login", "method": "password", "success": true, "duration_ms": 211}
+2026-11-27T16:12:01.538Z | INFO     | 172.16.111.251 | user_8491 | {"action": "login", "method": "password", "success": true, "duration_ms": 872}
+2026-11-27T18:58:26.483Z | ERROR    | 10.116.109.12 | user_5489 | Database connection timeout after 30s while executing query on table 'sessions'
+2026-11-27T21:29:03.809Z | CRITICAL | 203.0.113.127 | user_6675 | {"event": "intrusion_detected", "attempts": 393, "target": "/internal/debug", "action_taken": "ip_blocked", "service": "user-service"}
+2026-11-28T00:15:33.271Z | INFO     | 10.142.96.248 | user_0646 | {"action": "login", "method": "sso", "success": true, "duration_ms": 605}
+2026-11-28T00:23:25.890Z | CRITICAL | 203.0.113.49  | user_3333 | {"event": "intrusion_detected", "attempts": 350, "target": "/internal/debug", "action_taken": "session_terminated", "service": "auth-gateway"}
+2026-11-28T02:31:18.528Z | ERROR    | 172.16.111.251 | user_8491 | Database connection timeout after 30s while executing query on table 'invoices'
+2026-11-28T03:30:07.193Z | INFO     | 172.16.213.108 | user_9883 | {"action": "login", "method": "password", "success": false, "duration_ms": 614}
+2026-11-28T03:30:08.851Z | INFO     | 172.16.213.108 | user_9883 | {"action": "login", "method": "password", "success": false, "duration_ms": 433}
+2026-11-28T03:30:15.653Z | INFO     | 172.16.213.108 | user_9883 | {"action": "login", "method": "password", "success": false, "duration_ms": 748}
+2026-11-28T03:30:22.771Z | INFO     | 172.16.213.108 | user_9883 | {"action": "login", "method": "password", "success": true, "duration_ms": 131}
+2026-11-28T05:44:35.647Z | INFO     | 172.16.236.196 | user_1207 | {"action": "login", "method": "token", "success": true, "duration_ms": 825}
+2026-11-28T05:54:40.775Z | INFO     | 172.16.189.141 | user_9523 | {"action": "login", "method": "token", "success": true, "duration_ms": 794}
+2026-11-28T07:57:56.354Z | INFO     | 192.168.87.248 | user_6675 | {"action": "login", "method": "token", "success": true, "duration_ms": 664}
+2026-11-28T10:24:20.259Z | WARNING  | 192.168.108.217 | user_7211 | {"action": "upload", "file": "bilan_2026.xlsx", "size_mb": 47.8, "warning": "file size close to limit (50 MB)"}
+2026-11-28T10:28:53.116Z | INFO     | 192.168.123.16 | user_3739 | {"action": "login", "method": "sso", "success": true, "duration_ms": 409}
+2026-11-28T10:53:43.615Z | INFO     | 192.168.87.248 | user_6675 | {"action": "login", "method": "password", "success": true, "duration_ms": 42}
+2026-11-28T11:47:22.460Z | ERROR    | 192.168.249.54 | user_3675 | Database connection timeout after 30s while executing query on table 'sessions'
+2026-11-28T12:48:11.858Z | INFO     | 192.168.150.225 | user_1966 | {"action": "login", "method": "password", "success": true, "duration_ms": 692}
+2026-11-28T13:29:50.273Z | WARNING  | 10.45.154.184 | user_4100 | {"action": "upload", "file": "bilan_2026.xlsx", "size_mb": 48.2, "warning": "file size close to limit (50 MB)"}
+2026-11-28T13:57:16.424Z | ERROR    | 10.7.172.249  | user_1243 | Database connection timeout after 30s while executing query on table 'products'
+2026-11-28T15:25:10.307Z | ERROR    | 10.142.96.248 | user_0646 | Database connection timeout after 30s while executing query on table 'payments'
+2026-11-28T15:47:22.213Z | INFO     | 192.168.249.54 | user_3675 | {"action": "login", "method": "sso", "success": false, "duration_ms": 411}
+2026-11-28T15:47:33.451Z | INFO     | 192.168.249.54 | user_3675 | {"action": "login", "method": "sso", "success": true, "duration_ms": 662}
+2026-11-28T16:53:13.080Z | INFO     | 203.0.113.49  | user_2026 | {"action": "login", "method": "password", "success": false, "duration_ms": 301}
+2026-11-28T16:53:14.363Z | INFO     | 203.0.113.49  | user_2026 | {"action": "login", "method": "password", "success": false, "duration_ms": 768}
+2026-11-28T16:53:14.769Z | INFO     | 203.0.113.49  | user_2026 | {"action": "login", "method": "password", "success": false, "duration_ms": 274}
+2026-11-28T16:53:15.393Z | INFO     | 203.0.113.49  | user_2026 | {"action": "login", "method": "password", "success": false, "duration_ms": 170}
+2026-11-28T16:53:17.671Z | INFO     | 203.0.113.49  | user_2026 | {"action": "login", "method": "password", "success": false, "duration_ms": 657}
+2026-11-28T16:53:19.819Z | INFO     | 203.0.113.49  | user_2026 | {"action": "login", "method": "password", "success": false, "duration_ms": 80}
+2026-11-28T16:53:20.665Z | CRITICAL | 203.0.113.49  | user_2026 | {"event": "intrusion_detected", "attempts": 6, "target": "/api/v1/keys", "action_taken": "ip_blocked", "service": "api-gateway"}
+2026-11-28T18:52:19.012Z | INFO     | 10.116.109.12 | user_5489 | {"action": "login", "method": "otp", "success": true, "duration_ms": 54}
+2026-11-28T20:07:27.269Z | INFO     | 10.116.109.12 | user_5489 | {"action": "login", "method": "password", "success": true, "duration_ms": 335}
+2026-11-28T21:56:19.319Z | INFO     | 192.168.84.190 | user_8453 | {"action": "login", "method": "otp", "success": true, "duration_ms": 138}
+2026-11-29T00:50:19.324Z | INFO     | 10.81.151.246 | user_1859 | {"action": "login", "method": "password", "success": true, "duration_ms": 36}
+2026-11-29T03:48:56.426Z | ERROR    | 192.168.249.54 | user_3675 | Database connection timeout after 30s while executing query on table 'sessions'
+2026-11-29T04:57:35.479Z | ERROR    | 192.168.151.33 | user_5959 | Database connection timeout after 30s while executing query on table 'users'
+2026-11-29T06:41:03.140Z | INFO     | 10.45.154.184 | user_4100 | {"action": "login", "method": "password", "success": true, "duration_ms": 797}
+2026-11-29T08:31:19.081Z | INFO     | 10.45.154.184 | user_4100 | {"action": "login", "method": "otp", "success": true, "duration_ms": 454}
+2026-11-29T10:39:10.138Z | ERROR    | 203.0.113.39  | user_5489 | Database connection timeout after 30s while executing query on table 'sessions'
+2026-11-29T12:38:54.672Z | INFO     | 192.168.123.16 | user_3739 | {"action": "login", "method": "token", "success": true, "duration_ms": 102}
+2026-11-29T15:50:41.943Z | INFO     | 192.168.87.248 | user_6675 | {"action": "login", "method": "token", "success": true, "duration_ms": 80}
+2026-11-29T16:04:05.600Z | INFO     | 172.16.169.35 | user_2026 | {"action": "login", "method": "otp", "success": true, "duration_ms": 490}
+2026-11-29T20:02:58.369Z | INFO     | 192.168.182.106 | user_2475 | {"action": "login", "method": "otp", "success": true, "duration_ms": 469}
+2026-11-29T23:02:49.109Z | INFO     | 10.7.172.249  | user_1243 | {"action": "login", "method": "otp", "success": true, "duration_ms": 46}
+2026-11-30T00:43:19.845Z | ERROR    | 172.16.213.108 | user_9883 | Database connection timeout after 30s while executing query on table 'users'
+2026-11-30T02:58:43.298Z | INFO     | 192.168.194.79 | user_8407 | {"action": "login", "method": "token", "success": false, "duration_ms": 277}
+2026-11-30T02:58:54.070Z | INFO     | 192.168.194.79 | user_8407 | {"action": "login", "method": "token", "success": true, "duration_ms": 487}
+2026-11-30T02:59:14.560Z | INFO     | 192.168.108.217 | user_7211 | {"action": "login", "method": "sso", "success": true, "duration_ms": 708}
+2026-11-30T06:25:15.196Z | INFO     | 10.29.4.57    | user_2780 | {"action": "login", "method": "sso", "success": true, "duration_ms": 365}
+2026-11-30T07:32:39.130Z | WARNING  | 172.16.85.165 | user_5402 | {"action": "upload", "file": "bilan_2026.xlsx", "size_mb": 46.8, "warning": "file size close to limit (50 MB)"}
+2026-11-30T08:38:58.340Z | ERROR    | 10.82.75.216  | user_1769 | Database connection timeout after 30s while executing query on table 'users'
+2026-11-30T11:55:44.897Z | INFO     | 10.7.45.177   | user_0045 | {"action": "login", "method": "token", "success": true, "duration_ms": 698}
+2026-11-30T15:25:35.408Z | ERROR    | 10.228.208.100 | user_3651 | Database connection timeout after 30s while executing query on table 'orders'
+2026-11-30T19:15:09.990Z | ERROR    | 203.0.113.148 | user_0045 | Database connection timeout after 30s while executing query on table 'payments'
+2026-11-30T21:33:59.973Z | INFO     | 192.168.249.54 | user_3675 | {"action": "login", "method": "password", "success": true, "duration_ms": 28}
+2026-11-30T22:26:34.705Z | INFO     | 172.16.40.88  | user_2144 | {"action": "login", "method": "password", "success": true, "duration_ms": 163}
+2026-12-01T00:42:25.762Z | INFO     | 192.168.249.54 | user_3675 | {"action": "login", "method": "token", "success": true, "duration_ms": 347}
+2026-12-01T02:31:51.069Z | WARNING  | 172.16.85.165 | user_5402 | {"action": "upload", "file": "backup_db.sql", "size_mb": 47.5, "warning": "file size close to limit (50 MB)"}
+2026-12-01T04:24:51.685Z | INFO     | 192.168.84.190 | user_8453 | {"action": "login", "method": "sso", "success": true, "duration_ms": 798}
+2026-12-01T04:39:59.875Z | INFO     | 10.7.45.177   | user_0045 | {"action": "login", "method": "token", "success": true, "duration_ms": 20}
+2026-12-01T06:25:29.530Z | WARNING  | 172.16.189.141 | user_9523 | {"action": "upload", "file": "presentation.pptx", "size_mb": 45.6, "warning": "file size close to limit (50 MB)"}
+2026-12-01T06:28:59.895Z | WARNING  | 192.168.182.106 | user_2475 | {"action": "upload", "file": "presentation.pptx", "size_mb": 45.2, "warning": "file size close to limit (50 MB)"}

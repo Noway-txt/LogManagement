@@ -26,7 +26,7 @@ def parsing_ligne(ligne : str):
         ligne: la ligne brute, avec les champs séparés par " | ".
 
     Returns:
-        dict: Les clés sont "datetime, "severite", "ipaddress", "JSON" (si =None, regarder dans "string")
+        dict: Les clés sont "datetime", "severite", "ipaddress", "JSON" (si =None, regarder dans "string")
 
     Raises:
         ValueError: si la ligne n'a pas le bon nombre de champs.
