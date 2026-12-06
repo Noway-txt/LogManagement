@@ -26,7 +26,8 @@ def parsing_ligne(ligne : str):
         ligne: la ligne brute, avec les champs séparés par " | ".
 
     Returns:
-        dict: Les clés sont "datetime", "severite", "ipaddress", "JSON" (si =None, regarder dans "string")
+        dict: Les clés sont "datetime", "severite", "ipaddress", "user", "metadata", "JSON" (si =None, regarder dans "string").
+            "metadata" est un tuple immuable (ipaddress, user, severite).
 
     Raises:
         ValueError: si la ligne n'a pas le bon nombre de champs.
@@ -45,7 +46,7 @@ def parsing_ligne(ligne : str):
 
    
     #l'horodatage est au format iso donc on peut directement :
-    dict_parsing["datetime"] = datetime.fromisoformat(liste_data[0])
+    dict_parsing["datetime"] = datetime.fromisoformat(liste_data[0].replace("Z", "+00:00"))
 
     dict_parsing["severite"] = liste_data[1]
 
@@ -58,6 +59,9 @@ def parsing_ligne(ligne : str):
 
     dict_parsing["user"] = liste_data[3]
 
+    # métadonnées fixes sous forme de tuple (immuable)
+    dict_parsing["metadata"] = (ip, liste_data[3], liste_data[1])
+
     try: 
         jsonData = json.loads(liste_data[4])
     except json.JSONDecodeError:
@@ -67,5 +71,3 @@ def parsing_ligne(ligne : str):
         dict_parsing["JSON"] = jsonData
 
     return dict_parsing
-
-
