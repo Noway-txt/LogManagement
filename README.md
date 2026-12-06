@@ -1,12 +1,24 @@
-# LogManagement
-On met dans /data tous les fichiers qui ne sont pas du code. 
-    Il y a un dossier log car le fichier précise que l'on doit pouvoir lire plusieurs fichiers successivement
-Ils peuvent être des fichiers de log, de sauvegarde etc...
+## Installation
 
-main.py ne contient que des appels de fonctions et le menu du programme
-    Toute autre fonction doit être développé dans un fichier à part 
+1. Cloner ou télécharger le projet, puis se placer à la racine du dossier :
 
-Chaque module doit être codé dans son propre package (mod1, mod2, etc), qui contient tous les fichiers de dev nécessaire
-Chaque module est dans un package et doit donc avoir un fichier __init__.py 
+   cd LogManagement
 
-Pour le dossier .venv jsp ce qu'il se passe dedans et on touche pas imo
+2. Créer l'environnement virtuel :
+
+   python -m venv .venv
+
+3. Activer l'environnement virtuel :
+
+   - Windows : `.venv\Scripts\activate`
+   - Linux / macOS : `source .venv/bin/activate`
+
+4. Installer les dépendances :
+
+   pip install -r requirements.txt
+
+## Lancement
+
+Depuis la racine du projet, avec l'environnement activé :
+
+   python main.py
